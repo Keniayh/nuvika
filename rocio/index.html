@@ -1,0 +1,489 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Rocío · skincare · Nuvika</title>
+<meta name="description" content="Escoges tu tipo de piel y te arma la rutina de cuatro pasos. Mira cómo quedaría en cada plan.">
+<link rel="canonical" href="https://nuvika.netlify.app/rocio/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Nuvika">
+<meta property="og:locale" content="es_CO">
+<meta property="og:url" content="https://nuvika.netlify.app/rocio/">
+<meta property="og:title" content="Rocío · Skincare — diseño de Nuvika">
+<meta property="og:description" content="Escoges tu tipo de piel y te arma la rutina de cuatro pasos. Mira cómo quedaría en cada plan.">
+<meta property="og:image" content="https://nuvika.netlify.app/og/rocio.jpg">
+<meta property="og:image:secure_url" content="https://nuvika.netlify.app/og/rocio.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Rocío · Skincare — diseño de Nuvika">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Rocío · Skincare — diseño de Nuvika">
+<meta name="twitter:description" content="Escoges tu tipo de piel y te arma la rutina de cuatro pasos. Mira cómo quedaría en cada plan.">
+<meta name="twitter:image" content="https://nuvika.netlify.app/og/rocio.jpg">
+<meta name="theme-color" content="#24342C">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&amp;family=Jost:wght@400;500;600&amp;family=Manrope:wght@500;700;800&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#f2efe9}
+a{color:inherit}
+
+.g-prod{display:grid;grid-template-columns:repeat(var(--cols,3),minmax(0,1fr))}
+.g-3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr))}
+.g-2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}
+.row-np{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:4px 12px}
+.chips{display:flex;gap:6px;overflow-x:auto;scrollbar-width:none;padding-bottom:4px}
+.chips::-webkit-scrollbar{display:none}
+.chips>*{flex:none}
+.clamp2{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+h1,h2,h3{overflow-wrap:break-word}
+@media (max-width:900px){.g-prod{grid-template-columns:repeat(2,minmax(0,1fr))!important;column-gap:14px!important;row-gap:36px!important}.g-3{grid-template-columns:1fr}.g-prod h3{font-size:19px!important}}
+@media (max-width:640px){.g-2{grid-template-columns:1fr}section,header,footer{padding-left:20px!important;padding-right:20px!important}.hide-sm{display:none!important}}
+::selection{background:#6f8371;color:#fff}html{scrollbar-color:#6f8371 transparent}:focus-visible{outline:2px solid #6f8371;outline-offset:3px}
+.paso{animation:entra 520ms cubic-bezier(0.23,1,0.32,1) both}
+.paso:nth-child(2){animation-delay:60ms}.paso:nth-child(3){animation-delay:120ms}.paso:nth-child(4){animation-delay:180ms}
+@keyframes entra{from{opacity:0;transform:translateY(14px)}}
+@media (prefers-reduced-motion:reduce){.paso{animation:none}}
+
+:root{--s1:8px;--s2:16px;--s3:24px;--s4:32px;--s5:40px;--s6:48px;--s8:64px;--s10:80px;--s12:96px;--s16:128px;
+--t-xs:14px;--t-sm:16px;--t-md:20px;--t-lg:25px;--t-xl:31px;--t-2xl:clamp(32px,4vw,49px);--t-3xl:clamp(40px,6vw,76px);--t-4xl:clamp(52px,9vw,120px);
+--ink:#23262b;--bg:#f2efe9;--acc:#6f8371}
+.wrap{max-width:1360px;margin:0 auto;padding-left:var(--s4);padding-right:var(--s4)}
+.glass{background:rgba(255,255,255,.55);-webkit-backdrop-filter:blur(18px) saturate(160%);backdrop-filter:blur(18px) saturate(160%);border:1px solid rgba(255,255,255,.6);box-shadow:0 1px 0 rgba(255,255,255,.5) inset,0 24px 48px -24px rgba(0,0,0,.35)}
+.glass-dark{background:rgba(20,20,20,.38);-webkit-backdrop-filter:blur(18px) saturate(150%);backdrop-filter:blur(18px) saturate(150%);border:1px solid rgba(255,255,255,.18);box-shadow:0 24px 48px -24px rgba(0,0,0,.5)}
+.ambient{position:relative;isolation:isolate;overflow-x:clip}
+.ambient::before{content:"";position:absolute;inset:-10% -5% auto;height:70%;z-index:-1;pointer-events:none;background:radial-gradient(40% 50% at 20% 30%,color-mix(in srgb,var(--acc) 28%,transparent),transparent 70%),radial-gradient(35% 45% at 85% 20%,rgba(255,236,200,.55),transparent 70%);filter:blur(24px)}
+.pgrid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:var(--s5) var(--s3)}
+.card{display:flex;flex-direction:column;gap:var(--s1)}
+.card .ph{position:relative;aspect-ratio:4/5;overflow:hidden;border-radius:16px;background:#ddd}
+.card .ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform 600ms cubic-bezier(.23,1,.32,1)}
+@media (hover:hover) and (pointer:fine){.card:hover .ph img{transform:scale(1.04)}}
+.badge{position:absolute;top:var(--s1);left:var(--s1);padding:4px 10px;border-radius:999px;font-size:13px;font-weight:700}
+.banner{position:relative;overflow:hidden;min-height:clamp(220px,28vw,400px);display:flex;align-items:flex-end}
+.banner>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.banner::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(0,0,0,.55),rgba(0,0,0,.05) 70%)}
+.banner>.cap{position:relative;z-index:1}
+.hscroll{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(220px,1fr);gap:var(--s3);overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;padding-bottom:var(--s1)}
+.hscroll::-webkit-scrollbar{display:none}.hscroll>*{scroll-snap-align:start}
+@media (max-width:1000px){.pgrid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media (max-width:720px){.wrap{padding-left:var(--s2);padding-right:var(--s2)}.pgrid{grid-template-columns:repeat(2,minmax(0,1fr));gap:var(--s4) var(--s2)}.hscroll{grid-auto-columns:72%}}
+</style>
+<script>if(/[?&]embed/.test(location.search))document.documentElement.classList.add('embed')</script>
+<style>.embed [data-chrome]{display:none!important}html{-webkit-tap-highlight-color:transparent;-webkit-text-size-adjust:100%;scroll-behavior:smooth}button,a{touch-action:manipulation}input,select,textarea{font-size:16px}button{-webkit-user-select:none;user-select:none}@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important;animation:none!important}}</style>
+</head>
+<body>
+<div id="app"></div>
+<template id="tpl">
+<div style="font-family: 'Jost', system-ui, sans-serif; color: #23262b; background: #f2efe9; font-size: 17px; line-height: 1.6">
+<div data-chrome="1" style="background: #24342C; color: #F4EFE7; font-family: 'Manrope', system-ui, sans-serif; font-size: 13px; padding: 8px 16px; display: flex; flex-wrap: wrap; justify-content: center; gap: 4px 14px; align-items: center">
+<a href="../" style="text-decoration: none; font-weight: 700; letter-spacing: 0.14em">NUVIKA</a>
+<span style="opacity: 0.75">Diseño de muestra · negocio ficticio</span>
+<a href="../#contacto" style="font-weight: 700; color: #F4EFE7">Quiero uno así para mi negocio</a>
+</div>
+<div data-chrome="1" style="background: #121212; color: #fff; font-family: 'Manrope', system-ui, sans-serif; padding: 10px 16px 12px; display: flex; flex-direction: column; align-items: center; gap: 8px">
+<div role="group" aria-label="Ver este diseño en cada plan" class="chips" style="max-width: 100%; align-items: center">
+<span style="font-size: 13px; opacity: 0.7; padding-right: 4px">Ver por plan</span>
+<sc-for list="{{plans}}" as="pl" hint-placeholder-count="4"><button type="button" onClick="{{pl.pick}}" aria-pressed="{{pl.on}}" style="{{pl.style}}">{{pl.label}}</button></sc-for>
+</div>
+<span style="font-size: 13px; opacity: 0.75; text-align: center; max-width: 70ch">{{planNote}}</span>
+<sc-if value="{{isIntegral}}" hint-placeholder-val="{{ true }}"><button type="button" onClick="{{abrirPanel}}" style="min-height: 40px; padding: 0 16px; border: 0; border-radius: 999px; background: #fff; color: #121212; font: inherit; font-size: 14px; font-weight: 800; cursor: pointer; display: inline-flex; align-items: center; gap: 8px"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><rect x="3" y="3" width="7" height="9" rx="1.5"/><rect x="14" y="3" width="7" height="5" rx="1.5"/><rect x="14" y="12" width="7" height="9" rx="1.5"/><rect x="3" y="16" width="7" height="5" rx="1.5"/></svg>Ver panel del negocio</button></sc-if>
+</div>
+<sc-if value="{{hayAvisoNeg}}" hint-placeholder-val="{{ false }}"><div role="note" style="background: #6f8371; color: #fff; padding: 12px 20px; text-align: center; font-weight: 700; font-size: 16px">{{avisoNeg}}</div></sc-if>
+<sc-if value="{{isEsencia}}" hint-placeholder-val="{{ false }}">
+<section style="max-width: 1180px; margin: 0 auto; padding: 88px 32px; display: flex; flex-wrap: wrap; gap: 56px; align-items: center">
+<div style="flex: 1 1 380px; min-width: 0; display: flex; flex-direction: column; gap: 16px">
+<h1 style="margin: 0; font-family: 'Cormorant Garamond', serif; font-size: clamp(38px, 4.8vw, 66px); line-height: 1; letter-spacing: -0.02em">Así quedaría el Instagram de Rocío</h1>
+<p style="margin: 0; font-size: 19px; max-width: 44ch">Destacadas por tipo de piel, la rutina de cada una fijada y respuestas rápidas para asesorar.</p>
+<p style="margin: 0; opacity: 0.8">Bio clara · enlace directo a WhatsApp · historias destacadas · WhatsApp Business con catálogo · página de enlaces · guía de contenido y capacitación.</p>
+</div>
+<div style="flex: 0 1 380px; width: 100%; max-width: 380px; margin: 0 auto; background: #fff; color: #111; border-radius: 34px; padding: 22px 16px 16px; font-family: system-ui, sans-serif; box-shadow: 0 30px 60px rgba(0,0,0,0.12)">
+<p style="margin: 0 0 14px; font-weight: 700; text-align: center">rocio.piel</p>
+<div style="display: flex; align-items: center; gap: 16px; margin-bottom: 12px">
+<span style="flex: none; width: 76px; height: 76px; border-radius: 50%; background: #6f8371; color: #fff; display: grid; place-items: center; font-family: 'Cormorant Garamond', serif; font-size: 22px; font-weight: 700">r</span>
+<div style="flex: 1; display: flex; justify-content: space-around; text-align: center; font-size: 13px"><p style="margin: 0"><strong style="display: block; font-size: 16px">146</strong>publicaciones</p><p style="margin: 0"><strong style="display: block; font-size: 16px">3.210</strong>seguidores</p></div>
+</div>
+<p style="margin: 0 0 12px; font-size: 14px; line-height: 1.4"><strong style="display: block">Rocío · Skincare</strong>Rutinas simples para piel real. Asesoría gratis ↓<br><span style="color:#00376b;font-weight:600">wa.me/rocio</span></p>
+<div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 6px; margin-bottom: 14px"><span style="background: #efefef; border-radius: 8px; padding: 7px; text-align: center; font-size: 13px; font-weight: 600">Seguir</span><span style="background: #1f8f4e; color: #fff; border-radius: 8px; padding: 7px; text-align: center; font-size: 13px; font-weight: 600">WhatsApp</span></div>
+<div style="display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 2px">
+<sc-for list="{{igCells}}" as="c" hint-placeholder-count="9"><div style="aspect-ratio: 1; background: {{c.bg}}"></div></sc-for>
+</div>
+</div>
+</section>
+</sc-if>
+<sc-if value="{{isWeb}}" hint-placeholder-val="{{ true }}">
+<header style="max-width: 1120px; margin: 0 auto; padding: 20px 32px; display: flex; align-items: center; gap: 16px; border-bottom: 1px solid #d9d3c8">
+<span style="font-family: 'Cormorant Garamond', serif; font-size: 30px; font-weight: 600; letter-spacing: 0.3em; margin-right: auto">ROCÍO</span>
+<sc-if value="{{isIntegral}}" hint-placeholder-val="{{ true }}"><button type="button" onClick="{{toggleCart}}" aria-label="Bolsa, {{count}} productos" style="flex: none; display: inline-flex; align-items: center; gap: 8px; min-height: 44px; padding: 6px 8px 6px 16px; border: 0; border-radius: 999px; background: #23262b; color: #f2efe9; font: inherit; font-weight: 700; cursor: pointer">Bolsa <span style="min-width: 30px; height: 30px; border-radius: 999px; background: #6f8371; color: #fff; display: grid; place-items: center">{{count}}</span></button></sc-if>
+</header>
+<section data-banner="1" style="position: relative; min-height: min(62svh, 560px); display: flex; align-items: flex-end; overflow: hidden; background: #d9ddd3">
+<img src="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20400%20500%22%20preserveAspectRatio%3D%22xMidYMid%20slice%22%3E%3Cdefs%3E%3CradialGradient%20id%3D%22l%22%20cx%3D%22.3%22%20cy%3D%22.2%22%20r%3D%22.9%22%3E%3Cstop%20offset%3D%220%22%20stop-color%3D%22%23fff%22%20stop-opacity%3D%22.45%22/%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%23fff%22%20stop-opacity%3D%220%22/%3E%3C/radialGradient%3E%3C/defs%3E%3Crect%20width%3D%22400%22%20height%3D%22500%22%20fill%3D%22%23d9ddd3%22/%3E%3Crect%20width%3D%22400%22%20height%3D%22500%22%20fill%3D%22url%28%23l%29%22/%3E%3C/svg%3E" alt="Productos de cuidado de la piel" data-label="banner skincare" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover">
+<div class="wrap" style="position: relative; width: 100%; padding-top: var(--s16); padding-bottom: var(--s6)">
+<div class="glass" style="max-width: 520px; padding: var(--s4); border-radius: 20px; color: #23262b; display: flex; flex-direction: column; gap: var(--s1)"><p style="margin: 0; font-family: Jost, sans-serif; font-size: 14px; letter-spacing: .14em">SKINCARE CON ASESORÍA · BUCARAMANGA</p><p style="margin: 0; font-family: 'Cormorant Garamond', serif; font-size: var(--t-2xl); line-height: 1.05">Menos productos, mejor piel.</p></div>
+</div></section>
+
+<section style="max-width: 1120px; margin: 0 auto; padding: 72px 32px 40px">
+<h1 style="margin: 0; font-family: 'Cormorant Garamond', serif; font-weight: 500; font-size: clamp(50px, 6.6vw, 96px); line-height: 0.95; max-width: 14ch">Tu rutina, en cuatro pasos y sin adivinar</h1>
+<p style="margin: 22px 0 0; font-size: 19px; max-width: 46ch; opacity: 0.85">Dinos cómo es tu piel y te armamos la rutina de mañana y noche con lo justo.</p>
+</section>
+<section style="max-width: 1120px; margin: 0 auto; padding: 0 32px 40px">
+<div role="radiogroup" aria-label="Tipo de piel" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 220px), 1fr)); gap: 10px">
+<sc-for list="{{pieles}}" as="o" hint-placeholder-count="4"><button type="button" role="radio" aria-checked="{{o.on}}" onClick="{{o.pick}}" style="{{o.style}}"><span style="display: block; font-family: 'Cormorant Garamond', serif; font-size: 28px; line-height: 1.1">{{o.l}}</span><span style="font-size: 14px; opacity: 0.75">{{o.d}}</span></button></sc-for>
+</div>
+</section>
+<section style="max-width: 1120px; margin: 0 auto; padding: 24px 32px 96px; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 380px), 1fr)); gap: 40px; align-items: start">
+<div>
+<sc-if value="{{isIntegral}}" hint-placeholder-val="{{ true }}"><div role="group" aria-label="Momento del día" id="rutina" data-menu="Tu rutina" style="display: inline-flex; margin-bottom: 14px; padding: 4px; background: #e3ddd2"><sc-for list="{{momentos}}" as="m" hint-placeholder-count="2"><button type="button" onClick="{{m.pick}}" aria-pressed="{{m.on}}" style="{{m.style}}">{{m.l}}</button></sc-for></div></sc-if>
+<ol style="margin: 0; padding: 0; list-style: none; display: flex; flex-direction: column">
+<sc-for list="{{rutina}}" as="p" hint-placeholder-count="4">
+<li class="paso" style="display: grid; grid-template-columns: 84px minmax(0, 1fr) auto; gap: 18px; align-items: center; padding: 18px 0; border-top: 1px solid #cfc8bb">
+<div style="position: relative; overflow: hidden; aspect-ratio: 1; background: {{p.bg}}"><img src="{{p.img}}" alt="{{p.foto}}" data-label="{{p.foto}}" loading="lazy" decoding="async" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; display: block"></div>
+<div><p style="margin: 0; font-size: 14px; color: #6f8371; font-weight: 600">{{p.paso}}</p><p style="margin: 2px 0 0; font-family: 'Cormorant Garamond', serif; font-size: 24px; font-weight: 600; line-height: 1.1">{{p.nombre}}</p></div>
+<p style="margin: 0; font-weight: 600; white-space: nowrap">{{p.precio}}</p>
+</li>
+</sc-for>
+</ol>
+</div>
+<aside style="position: sticky; top: 24px; background: #23262b; color: #f2efe9; padding: 32px; display: flex; flex-direction: column; gap: 14px">
+<p style="margin: 0; font-family: 'Cormorant Garamond', serif; font-size: 32px; line-height: 1.05">Rutina piel {{pielNombre}}</p>
+<p style="margin: 0; opacity: 0.8">Por separado {{suelto}}. En rutina completa ahorras el 12 %.</p>
+<p style="margin: 0; font-size: 34px; font-weight: 600">{{combo}}</p>
+<sc-if value="{{isIntegral}}" hint-placeholder-val="{{ true }}"><button type="button" onClick="{{addRutina}}" style="min-height: 54px; border: 0; background: #f2efe9; color: #23262b; font: inherit; font-weight: 600; letter-spacing: 0.06em; cursor: pointer">{{rutinaBtn}}</button></sc-if>
+<sc-if value="{{simple}}" hint-placeholder-val="{{ false }}"><a href="#" onClick="{{verMensaje}}" data-msg="{{msgRutina}}" style="min-height: 54px; background: #f2efe9; color: #23262b; font-weight: 600; text-decoration: none; display: flex; align-items: center; justify-content: center">Pedir por WhatsApp</a></sc-if>
+<p style="margin: 0; font-size: 14px; opacity: 0.7">Mañana: los cuatro pasos. Noche: limpiar, tratar e hidratar.</p>
+</aside>
+</section>
+<section id="tienda" data-menu="La tienda" class="ambient" style="padding: var(--s12) 0 var(--s10)">
+<div class="wrap" style="display: flex; flex-direction: column; gap: var(--s5)">
+<div style="display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: var(--s2)"><h2 style="margin: 0; font-family: 'Cormorant Garamond', serif; font-size: var(--t-3xl); line-height: 1; ">La tienda</h2><p style="margin: 0; opacity: .7">{{nTienda}} productos</p></div>
+<sc-if value="{{isIntegral}}" hint-placeholder-val="{{ true }}"><div role="group" aria-label="Filtrar" class="chips" style="gap: var(--s1)"><sc-for list="{{tcats}}" as="c" hint-placeholder-count="4"><button type="button" onClick="{{c.pick}}" aria-pressed="{{c.on}}" style="{{c.style}}">{{c.l}}</button></sc-for></div></sc-if>
+<div class="pgrid">
+<sc-for list="{{tienda1}}" as="p" hint-placeholder-count="8">
+<article class="card">
+<div class="ph" style="border-radius: 4px; background: {{p.bg}}"><img src="{{p.img}}" alt="{{p.nombre}}" data-label="{{p.foto}}" loading="lazy" decoding="async"><sc-if value="{{p.hayBadge}}" hint-placeholder-val="{{ false }}"><span class="badge glass" style="color: var(--ink)">{{p.badge}}</span></sc-if></div>
+<h3 style="margin: var(--s1) 0 0; font-size: var(--t-sm); font-weight: 700; line-height: 1.35">{{p.nombre}}</h3>
+<p style="margin: 0; font-size: 15px; opacity: .7">{{p.desc}}</p>
+<p style="margin: 0; font-weight: 700"><s style="opacity: .5; font-size: 14px; font-weight: 400">{{p.antesTxt}}</s> {{p.precio}}</p>
+<sc-if value="{{isIntegral}}" hint-placeholder-val="{{ true }}"><button type="button" onClick="{{p.add}}" style="min-height: 44px; margin-top: var(--s1); border: 0; border-radius: 999px; background: #6f8371; color: #fff; font: inherit; font-weight: 700; cursor: pointer; {{p.btnOn}}">{{p.btn}}</button></sc-if>
+<sc-if value="{{simple}}" hint-placeholder-val="{{ false }}"><a href="#" onClick="{{verMensaje}}" data-msg="{{p.msg}}" style="font-weight: 700; color: #6f8371; padding-top: var(--s1)">Pedir por WhatsApp →</a></sc-if>
+</article>
+</sc-for>
+</div>
+</div>
+</section>
+<section data-banner="1" class="banner" style="background: #c9a46a; color: #fff">
+<img src="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20400%20500%22%20preserveAspectRatio%3D%22xMidYMid%20slice%22%3E%3Cdefs%3E%3CradialGradient%20id%3D%22l%22%20cx%3D%22.3%22%20cy%3D%22.2%22%20r%3D%22.9%22%3E%3Cstop%20offset%3D%220%22%20stop-color%3D%22%23fff%22%20stop-opacity%3D%22.45%22/%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%23fff%22%20stop-opacity%3D%220%22/%3E%3C/radialGradient%3E%3C/defs%3E%3Crect%20width%3D%22400%22%20height%3D%22500%22%20fill%3D%22%23c9a46a%22/%3E%3Crect%20width%3D%22400%22%20height%3D%22500%22%20fill%3D%22url%28%23l%29%22/%3E%3C/svg%3E" alt="Te decimos qué usar, en qué orden y por qué" data-label="sérum vitamina C" loading="lazy">
+<div class="wrap cap" style="width: 100%; padding-top: var(--s8); padding-bottom: var(--s6)"><p style="margin: 0 0 var(--s1); font-size: 15px; font-weight: 700; opacity: .92">Asesoría gratis por WhatsApp</p><h2 style="margin: 0; font-family: 'Cormorant Garamond', serif; font-size: var(--t-2xl); line-height: 1.02; max-width: 18ch; ">Te decimos qué usar, en qué orden y por qué</h2></div>
+</section>
+<sc-if value="{{hayTienda2}}" hint-placeholder-val="{{ true }}"><section class="ambient" style="padding: var(--s10) 0 var(--s10)"><div class="wrap"><div class="pgrid">
+<sc-for list="{{tienda2}}" as="p" hint-placeholder-count="8">
+<article class="card">
+<div class="ph" style="border-radius: 4px; background: {{p.bg}}"><img src="{{p.img}}" alt="{{p.nombre}}" data-label="{{p.foto}}" loading="lazy" decoding="async"><sc-if value="{{p.hayBadge}}" hint-placeholder-val="{{ false }}"><span class="badge glass" style="color: var(--ink)">{{p.badge}}</span></sc-if></div>
+<h3 style="margin: var(--s1) 0 0; font-size: var(--t-sm); font-weight: 700; line-height: 1.35">{{p.nombre}}</h3>
+<p style="margin: 0; font-size: 15px; opacity: .7">{{p.desc}}</p>
+<p style="margin: 0; font-weight: 700"><s style="opacity: .5; font-size: 14px; font-weight: 400">{{p.antesTxt}}</s> {{p.precio}}</p>
+<sc-if value="{{isIntegral}}" hint-placeholder-val="{{ true }}"><button type="button" onClick="{{p.add}}" style="min-height: 44px; margin-top: var(--s1); border: 0; border-radius: 999px; background: #6f8371; color: #fff; font: inherit; font-weight: 700; cursor: pointer; {{p.btnOn}}">{{p.btn}}</button></sc-if>
+<sc-if value="{{simple}}" hint-placeholder-val="{{ false }}"><a href="#" onClick="{{verMensaje}}" data-msg="{{p.msg}}" style="font-weight: 700; color: #6f8371; padding-top: var(--s1)">Pedir por WhatsApp →</a></sc-if>
+</article>
+</sc-for>
+</div></div></section></sc-if>
+
+<section style="background: #e3ddd2" id="asesoria" data-menu="Asesoría">
+<div style="max-width: 1120px; margin: 0 auto; padding: 80px 32px; display: flex; flex-wrap: wrap; gap: 20px 56px; align-items: center; justify-content: space-between">
+<h2 style="margin: 0; font-family: 'Cormorant Garamond', serif; font-weight: 500; font-size: clamp(32px, 4vw, 52px); line-height: 1.05; max-width: 20ch">¿Tu piel no encaja en ninguna?</h2>
+<a href="#" onClick="{{verMensaje}}" data-msg="[DEMO] Hola Rocío, quiero asesoría para mi tipo de piel." style="min-height: 52px; padding: 0 26px; background: #23262b; color: #f2efe9; text-decoration: none; display: inline-flex; align-items: center; letter-spacing: 0.06em; font-size: 15px">PEDIR ASESORÍA GRATIS</a>
+</div>
+</section>
+<sc-if value="{{hasRedes}}" hint-placeholder-val="{{ false }}">
+<section style="background: #6f8371; color: #fff; padding: 96px 0">
+<div style="max-width: 1200px; margin: 0 auto; padding: 0 32px; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 12px 40px"><h2 style="margin: 0; font-family: 'Cormorant Garamond', serif; font-size: clamp(34px, 4.2vw, 56px); line-height: 1.02">Y para las redes de Rocío</h2><p style="margin: 0; opacity: 0.78; max-width: 38ch">Plantillas con tu marca para publicar cada semana sin empezar de cero.</p></div>
+<div class="chips" style="max-width: 1200px; margin: 32px auto 0; padding: 0 32px; gap: 16px; scroll-snap-type: x mandatory"><div style="flex: 0 0 min(300px, 78vw); aspect-ratio: 4 / 5; scroll-snap-align: start; border-radius: 2px; background: #f2efe9; color: #23262b; padding: 24px; box-sizing: border-box; display: flex; flex-direction: column; justify-content: flex-end; gap: 10px"><p style="margin:0;font-size:14px;letter-spacing:.14em">PASO 2 · TRATAR</p><p style="margin:0;font-family:'Cormorant Garamond', serif;font-size:38px;line-height:1">Niacinamida: qué es y cuándo usarla</p></div><div style="flex: 0 0 min(300px, 78vw); aspect-ratio: 4 / 5; scroll-snap-align: start; border-radius: 2px; background: #23262b; color: #f2efe9; padding: 24px; box-sizing: border-box; display: flex; flex-direction: column; justify-content: space-between; gap: 10px"><p style="margin:0">Esta semana</p><p style="margin:0;font-family:'Cormorant Garamond', serif;font-size:38px;line-height:1">Rutina piel mixta con 12 % menos</p></div><div style="flex: 0 0 min(300px, 78vw); aspect-ratio: 4 / 5; scroll-snap-align: start; border-radius: 2px; background: #e3ddd2; color: #23262b; padding: 24px; box-sizing: border-box; display: flex; flex-direction: column; justify-content: flex-start; gap: 10px"><p style="margin:0;font-family:'Cormorant Garamond', serif;font-size:34px;line-height:1.05">¿Protector en un día nublado?</p><p style="margin:0">Sí. Te contamos por qué.</p></div></div>
+</section>
+</sc-if>
+<footer style="max-width: 1120px; margin: 0 auto; padding: 72px 32px 40px; text-align: center"><p style="margin: 0 0 12px; font-family: 'Cormorant Garamond', serif; font-size: clamp(64px, 13vw, 170px); letter-spacing: 0.2em; line-height: 0.9">ROCÍO</p><p style="margin: 0; opacity: 0.6">Skincare con asesoría · Bucaramanga</p></footer>
+<section id="redes" data-menu="Redes" aria-label="Redes sociales de Rocío" style="scroll-margin-top: 16px; padding: 40px 32px 48px; display: flex; flex-direction: column; align-items: center; gap: 14px; text-align: center">
+<p style="margin: 0; font-weight: 700">Síguenos · @rocio.piel</p>
+<div style="display: flex; flex-wrap: wrap; justify-content: center; gap: 10px"><a href="#" onClick="{{verRed}}" data-red="Instagram" aria-label="Instagram de Rocío" style="display: inline-flex; align-items: center; gap: 8px; min-height: 46px; padding: 0 16px; border-radius: 999px; box-shadow: inset 0 0 0 1.5px currentColor; color: inherit; text-decoration: none; font-weight: 700; font-size: 15px"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1.1" fill="currentColor" stroke="none"/></svg><span>Instagram</span></a><a href="#" onClick="{{verRed}}" data-red="TikTok" aria-label="TikTok de Rocío" style="display: inline-flex; align-items: center; gap: 8px; min-height: 46px; padding: 0 16px; border-radius: 999px; box-shadow: inset 0 0 0 1.5px currentColor; color: inherit; text-decoration: none; font-weight: 700; font-size: 15px"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3v11.5a3.5 3.5 0 1 1-3.5-3.5"/><path d="M14 3c.6 2.6 2.4 4.3 5 4.6"/></svg><span>TikTok</span></a><a href="#" onClick="{{verRed}}" data-red="Facebook" aria-label="Facebook de Rocío" style="display: inline-flex; align-items: center; gap: 8px; min-height: 46px; padding: 0 16px; border-radius: 999px; box-shadow: inset 0 0 0 1.5px currentColor; color: inherit; text-decoration: none; font-weight: 700; font-size: 15px"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M14.5 8H17V4.5h-2.5A3.5 3.5 0 0 0 11 8v2.5H8.5V14H11v6.5h3.5V14H17l.5-3.5h-3V8.6c0-.3.3-.6.5-.6Z"/></svg><span>Facebook</span></a><a href="#" onClick="{{verMensaje}}" data-msg="[DEMO] Hola Rocío, los encontré en su página y quiero más información." aria-label="WhatsApp de Rocío" style="display: inline-flex; align-items: center; gap: 8px; min-height: 46px; padding: 0 16px; border-radius: 999px; box-shadow: inset 0 0 0 1.5px currentColor; color: inherit; text-decoration: none; font-weight: 700; font-size: 15px"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.5 11.6a8.4 8.4 0 0 1-12.4 7.4L3.5 20.5l1.6-4.4A8.4 8.4 0 1 1 20.5 11.6Z"/><path d="M9 8.5c0 3.4 2.6 6.5 6.5 6.6l.9-1.6-2-1-1 .9c-1-.4-2-1.4-2.4-2.4l.9-1-1-2-1.9.5"/></svg><span>WhatsApp</span></a></div>
+</section>
+</sc-if>
+</div>
+<sc-if value="{{cartOpen}}" hint-placeholder-val="{{ false }}">
+<div onClick="{{cerrarCart}}" style="position: fixed; inset: 0; z-index: 60; background: rgba(0,0,0,0.45)"></div>
+<aside role="dialog" aria-modal="true" aria-label="Tu bolsa" style="position: fixed; z-index: 61; top: 0; right: 0; bottom: 0; width: min(440px, 100%); box-sizing: border-box; background: #f2efe9; color: #23262b; padding: 22px 22px calc(22px + env(safe-area-inset-bottom, 0px)); display: flex; flex-direction: column; gap: 14px; overflow-y: auto; overscroll-behavior: contain; box-shadow: -20px 0 60px rgba(0,0,0,0.25)">
+<div style="display: flex; align-items: center; justify-content: space-between; gap: 12px"><h2 style="margin: 0; font-size: 26px">Tu bolsa</h2><button type="button" onClick="{{cerrarCart}}" aria-label="Cerrar" style="width: 44px; height: 44px; border: 0; border-radius: 999px; background: rgba(0,0,0,0.14); color: #23262b; font: inherit; font-size: 20px; cursor: pointer">×</button></div>
+<sc-if value="{{cartVacio}}" hint-placeholder-val="{{ true }}"><p style="margin: 0; opacity: 0.75">Aún no has agregado productos.</p></sc-if>
+<sc-for list="{{cartLines}}" as="l" hint-placeholder-count="2">
+<div style="display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 6px 12px; align-items: center; padding-bottom: 12px; border-bottom: 1px solid rgba(0,0,0,0.14)">
+<p style="margin: 0; font-weight: 600">{{l.nombre}}</p><p style="margin: 0; font-weight: 700; white-space: nowrap">{{l.sub}}</p>
+<div style="display: flex; align-items: center; gap: 10px"><button type="button" onClick="{{l.menos}}" aria-label="{{l.aria}}" style="width: 44px; height: 44px; border: 0; border-radius: 999px; background: rgba(0,0,0,0.14); color: #23262b; font: inherit; font-size: 20px; cursor: pointer">−</button><span style="min-width: 20px; text-align: center; font-weight: 700">{{l.qty}}</span><button type="button" onClick="{{l.mas}}" aria-label="{{l.ariaMas}}" style="width: 44px; height: 44px; border: 0; border-radius: 999px; background: rgba(0,0,0,0.14); color: #23262b; font: inherit; font-size: 20px; cursor: pointer">+</button></div>
+</div>
+</sc-for>
+<sc-if value="{{cartLleno}}" hint-placeholder-val="{{ false }}">
+<p style="margin: 0; display: flex; justify-content: space-between; font-size: 20px; font-weight: 800"><span>Total</span><span>{{cartTotal}}</span></p>
+<label style="display: flex; flex-direction: column; gap: 6px; font-size: 14px; font-weight: 600">Nombre<input type="text" autocomplete="name" aria-label="Nombre" onInput="{{onNombre}}" style="width: 100%; box-sizing: border-box; min-height: 48px; padding: 0 12px; border: 1px solid rgba(0,0,0,0.14); border-radius: 10px; background: transparent; color: #23262b; font: inherit; font-size: 16px"></label>
+<label style="display: flex; flex-direction: column; gap: 6px; font-size: 14px; font-weight: 600">Celular<input type="tel" inputmode="tel" autocomplete="tel" aria-label="Celular" onInput="{{onCelular}}" style="width: 100%; box-sizing: border-box; min-height: 48px; padding: 0 12px; border: 1px solid rgba(0,0,0,0.14); border-radius: 10px; background: transparent; color: #23262b; font: inherit; font-size: 16px"></label>
+<label style="display: flex; flex-direction: column; gap: 6px; font-size: 14px; font-weight: 600">¿Cómo lo recibes?<select aria-label="Cómo lo recibes" onChange="{{onModo}}" style="width: 100%; box-sizing: border-box; min-height: 48px; padding: 0 12px; border: 1px solid rgba(0,0,0,0.14); border-radius: 10px; background: transparent; color: #23262b; font: inherit; font-size: 16px"><option>Domicilio</option><option>Recoger en el local</option></select></label>
+<label style="display: flex; flex-direction: column; gap: 6px; font-size: 14px; font-weight: 600">Dirección (si es domicilio)<input type="text" autocomplete="street-address" aria-label="Dirección" placeholder="Calle 45 # 27-30, apto 302" onInput="{{onDireccion}}" style="width: 100%; box-sizing: border-box; min-height: 48px; padding: 0 12px; border: 1px solid rgba(0,0,0,0.14); border-radius: 10px; background: transparent; color: #23262b; font: inherit; font-size: 16px"></label>
+<label style="display: flex; flex-direction: column; gap: 6px; font-size: 14px; font-weight: 600">Barrio y ciudad<input type="text" aria-label="Barrio y ciudad" placeholder="Cabecera, Bucaramanga" onInput="{{onBarrio}}" style="width: 100%; box-sizing: border-box; min-height: 48px; padding: 0 12px; border: 1px solid rgba(0,0,0,0.14); border-radius: 10px; background: transparent; color: #23262b; font: inherit; font-size: 16px"></label>
+<label style="display: flex; flex-direction: column; gap: 6px; font-size: 14px; font-weight: 600">Método de pago<select aria-label="Método de pago" onChange="{{onPago}}" style="width: 100%; box-sizing: border-box; min-height: 48px; padding: 0 12px; border: 1px solid rgba(0,0,0,0.14); border-radius: 10px; background: transparent; color: #23262b; font: inherit; font-size: 16px"><option>Nequi</option><option>Daviplata</option><option>Transferencia Bancolombia</option><option>Efectivo contraentrega</option></select></label>
+<label style="display: flex; flex-direction: column; gap: 6px; font-size: 14px; font-weight: 600">Fecha preferida de entrega<input type="datetime-local" aria-label="Fecha preferida de entrega" onInput="{{onEntrega}}" style="width: 100%; box-sizing: border-box; min-height: 48px; padding: 0 12px; border: 1px solid rgba(0,0,0,0.14); border-radius: 10px; background: transparent; color: #23262b; font: inherit; font-size: 16px"></label>
+<label style="display: flex; flex-direction: column; gap: 6px; font-size: 14px; font-weight: 600">Notas<textarea aria-label="Notas" rows="2" placeholder="Torre, portería, sin cebolla…" onInput="{{onNotas}}" style="width: 100%; box-sizing: border-box; min-height: 48px; padding: 0 12px; border: 1px solid rgba(0,0,0,0.14); border-radius: 10px; background: transparent; color: #23262b; font: inherit; font-size: 16px; min-height: 72px; padding-top: 10px; resize: vertical"></textarea></label>
+<sc-if value="{{hayCartError}}" hint-placeholder-val="{{ false }}"><p role="alert" style="margin: 0; padding: 10px 12px; border-radius: 10px; background: rgba(200,40,40,0.12); color: inherit; font-weight: 600">{{cartError}}</p></sc-if>
+<a href="#" onClick="{{enviar}}" style="min-height: 54px; border-radius: 999px; background: #23262b; color: #f2efe9; font-weight: 800; text-decoration: none; display: flex; align-items: center; justify-content: center">Ver cómo llega el pedido</a>
+<p style="margin: 0; font-size: 13px; opacity: 0.65; text-align: center">En la página real, el pedido llega armado al WhatsApp del negocio.</p>
+</sc-if>
+</aside>
+</sc-if>
+<style>
+.nv-bar{display:none}.nv-fab{display:none}
+@media (max-width:760px){.nv-bar{display:flex}.nv-pad{height:calc(84px + env(safe-area-inset-bottom,0px))}[role=status]{bottom:calc(96px + env(safe-area-inset-bottom,0px)) !important}}
+@media (min-width:761px){.nv-pad{display:none}.nv-fab{display:inline-flex}}
+.nv-bar button,.nv-fab{-webkit-tap-highlight-color:transparent;touch-action:manipulation;user-select:none;-webkit-user-select:none;transition:transform 120ms cubic-bezier(0.23,1,0.32,1)}
+.nv-bar button:active,.nv-fab:active{transform:scale(0.96)}
+@keyframes nvsube{from{transform:translateY(100%)}}@keyframes nvfade{from{opacity:0}}
+.nv-hoja{animation:nvsube 260ms cubic-bezier(0.32,0.72,0,1) both}.nv-velo{animation:nvfade 200ms ease-out both}
+@media (prefers-reduced-motion:reduce){.nv-hoja,.nv-velo{animation:nvfade 160ms ease both}}
+</style><sc-if value="{{isWeb}}" hint-placeholder-val="{{ true }}"><div class="nv-pad" aria-hidden="true"></div>
+<nav class="nv-bar" aria-label="Navegación rápida" style="font-family: 'Jost', system-ui, sans-serif; position: fixed; z-index: 40; left: 12px; right: 12px; bottom: calc(12px + env(safe-area-inset-bottom, 0px)); padding: 6px; gap: 6px; border-radius: 999px; background: #23262b; color: #f2efe9; box-shadow: 0 14px 34px rgba(0,0,0,0.28)">
+<button type="button" onClick="{{abrirMenu}}" aria-haspopup="dialog" aria-expanded="{{menuOpen}}" style="flex: 1; min-height: 52px; border: 0; border-radius: 999px; font: inherit; font-weight: 800; font-size: 16px; display: inline-flex; align-items: center; justify-content: center; gap: 8px; cursor: pointer; background: transparent; color: #f2efe9"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h10"/></svg><span>Menú</span></button><sc-if value="{{isIntegral}}" hint-placeholder-val="{{ true }}"><button type="button" onClick="{{toggleCart}}" aria-label="Ver pedido, {{count}} productos" style="flex: 1; min-height: 52px; border: 0; border-radius: 999px; font: inherit; font-weight: 800; font-size: 16px; display: inline-flex; align-items: center; justify-content: center; gap: 8px; cursor: pointer; flex: 1.4; background: #6f8371; color: #fff"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="M5 8h14l-1.2 12H6.2z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></svg><span>Pedido · {{count}}</span></button></sc-if>
+</nav></sc-if><sc-if value="{{isIntegral}}" hint-placeholder-val="{{ true }}"><sc-if value="{{cartLleno}}" hint-placeholder-val="{{ false }}"><button type="button" class="nv-fab" onClick="{{toggleCart}}" aria-label="Ver pedido, {{count}} productos" style="font-family: 'Jost', system-ui, sans-serif; position: fixed; z-index: 40; right: 24px; bottom: 24px; min-height: 56px; padding: 0 22px; border: 0; border-radius: 999px; background: #6f8371; color: #fff; font: inherit; font-weight: 800; align-items: center; gap: 10px; cursor: pointer; box-shadow: 0 14px 34px rgba(0,0,0,0.28)"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="M5 8h14l-1.2 12H6.2z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></svg><span>Pedido · {{count}} · {{cartTotal}}</span></button></sc-if></sc-if>
+<sc-if value="{{menuOpen}}" hint-placeholder-val="{{ false }}"><div class="nv-velo" onClick="{{cerrarMenu}}" style="position: fixed; inset: 0; z-index: 55; background: rgba(0,0,0,0.45)"></div>
+<div class="nv-hoja" role="dialog" aria-modal="true" aria-label="Menú" style="font-family: 'Jost', system-ui, sans-serif; position: fixed; z-index: 56; left: 0; right: 0; bottom: 0; max-height: 80dvh; overflow-y: auto; overscroll-behavior: contain; padding: 10px 20px calc(24px + env(safe-area-inset-bottom, 0px)); border-radius: 24px 24px 0 0; background: #23262b; color: #f2efe9">
+<div aria-hidden="true" style="width: 40px; height: 5px; border-radius: 999px; margin: 0 auto 10px; background: currentColor; opacity: 0.25"></div>
+<div style="display: flex; align-items: center; justify-content: space-between; margin-bottom: 6px"><p style="margin: 0; font-weight: 800; font-size: 20px">Ir a</p><button type="button" onClick="{{cerrarMenu}}" aria-label="Cerrar menú" style="width: 44px; height: 44px; border: 0; border-radius: 50%; background: rgba(127,127,127,0.18); color: inherit; font-size: 20px; cursor: pointer">×</button></div>
+<sc-for list="{{menuItems}}" as="m" hint-placeholder-count="5"><a href="#" onClick="{{irA}}" data-ir="{{m.id}}" style="display: flex; align-items: center; justify-content: space-between; min-height: 56px; border-bottom: 1px solid rgba(127,127,127,0.22); color: inherit; text-decoration: none; font-weight: 700; font-size: 18px">{{m.l}}<span aria-hidden="true" style="opacity: 0.5">→</span></a></sc-for>
+</div></sc-if>
+<style>.pn-sheet{animation:pnin 280ms cubic-bezier(0.32,0.72,0,1) both}@keyframes pnin{from{opacity:0;transform:translateY(24px)}}@media (prefers-reduced-motion:reduce){.pn-sheet{animation:none}}</style>
+<sc-if value="{{panelOpen}}" hint-placeholder-val="{{ false }}"><div class="pn-sheet" role="dialog" aria-modal="true" aria-label="Panel de Rocío" style="position: fixed; inset: 0; z-index: 80; overflow-y: auto; overscroll-behavior: contain; background: #f3f3f1; color: #1b1b1f; font-family: 'Manrope', system-ui, sans-serif; font-size: 16px; line-height: 1.45">
+<header style="position: sticky; top: 0; z-index: 2; background: rgba(243,243,241,0.86); backdrop-filter: blur(14px); -webkit-backdrop-filter: blur(14px); border-bottom: 1px solid #e3e3e6">
+<div style="max-width: 1080px; margin: 0 auto; padding: 12px 16px; display: flex; align-items: center; gap: 12px">
+<span aria-hidden="true" style="flex: none; width: 40px; height: 40px; border-radius: 12px; display: grid; place-items: center; background: #6f8371; color: #fff; font-weight: 800">R</span>
+<div style="min-width: 0; margin-right: auto"><p style="margin: 0; font-weight: 800; line-height: 1.2">Rocío</p><p style="margin: 0; font-size: 13px; color: #6b6b73">Panel · vista previa</p></div>
+<button type="button" onClick="{{cerrarPanel}}" style="flex: none; min-height: 44px; padding: 0 16px; border: 0; border-radius: 999px; background: #1b1b1f; color: #fff; font: inherit; font-weight: 800; cursor: pointer">Ver página</button>
+</div>
+<div style="max-width: 1080px; margin: 0 auto; padding: 0 16px 10px"><div role="tablist" aria-label="Secciones del panel" class="chips" style="display: flex; gap: 4px; padding: 4px; border-radius: 999px; background: #e6e6e9; width: max-content; max-width: 100%; overflow-x: auto"><sc-for list="{{ptabs}}" as="t" hint-placeholder-count="3"><button type="button" role="tab" aria-selected="{{t.on}}" onClick="{{t.pick}}" style="{{t.style}}">{{t.l}}</button></sc-for></div></div>
+</header>
+<main style="max-width: 1080px; margin: 0 auto; padding: 18px 16px 40px; display: flex; flex-direction: column; gap: 16px">
+<sc-if value="{{tabPedidos}}" hint-placeholder-val="{{ true }}">
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(140px, 1fr)); gap: 12px"><sc-for list="{{stats}}" as="k" hint-placeholder-count="4"><div style="background: #fff; border-radius: 18px; padding: clamp(16px, 3vw, 24px); box-shadow: 0 1px 2px rgba(0,0,0,0.06)"><p style="margin: 0; font-size: 34px; font-weight: 800; letter-spacing: -0.02em; font-variant-numeric: tabular-nums">{{k.n}}</p><p style="margin: 0; color: #6b6b73; font-size: 14px">{{k.l}}</p></div></sc-for></div>
+<p style="margin: 6px 0 0; color: #6b6b73; font-size: 14px">Los cambios que hagas aquí se ven de inmediato en la página. Lo que armen los clientes en la página llega aquí. Prueba: cierra el panel, haz un pedido o una reserva y vuelve.</p>
+<sc-for list="{{bandeja}}" as="m" hint-placeholder-count="2"><article style="background: #fff; border-radius: 18px; padding: clamp(16px, 3vw, 24px); box-shadow: 0 1px 2px rgba(0,0,0,0.06); display: flex; flex-direction: column; gap: 10px">
+<div style="display: flex; align-items: center; justify-content: space-between; gap: 10px"><span style="{{m.estStyle}}">{{m.est}}</span><span style="color: #6b6b73; font-size: 14px">{{m.h}}</span></div>
+<p style="margin: 0; white-space: pre-wrap; overflow-wrap: anywhere">{{m.t}}</p>
+<button type="button" onClick="{{m.marcar}}" style="align-self: flex-start; min-height: 44px; padding: 0 16px; border: 1px solid #d6d6dc; border-radius: 999px; background: #fff; color: #1b1b1f; font: inherit; font-weight: 700; cursor: pointer">{{m.btn}}</button>
+</article></sc-for>
+</sc-if>
+<sc-if value="{{tabProductos}}" hint-placeholder-val="{{ false }}"><section style="background: #fff; border-radius: 18px; padding: clamp(16px, 3vw, 24px); box-shadow: 0 1px 2px rgba(0,0,0,0.06)">
+<h2 style="margin: 0 0 4px; font-size: 20px">Productos</h2><p style="margin: 0 0 6px; color: #6b6b73; font-size: 14px">Cambia el precio, marca lo que se acabó o escóndelo de la página.</p>
+<sc-for list="{{prodsAdm}}" as="p" hint-placeholder-count="4"><div style="{{p.fila}}">
+<img src="{{p.img}}" alt="" style="grid-row: span 2; width: 56px; height: 56px; border-radius: 12px; object-fit: cover; background: {{p.bg}}">
+<p style="margin: 0; font-weight: 800; overflow-wrap: anywhere">{{p.nombre}}</p>
+<div style="display: flex; flex-wrap: wrap; align-items: center; gap: 10px 18px">
+<label style="display: inline-flex; align-items: center; gap: 8px; font-size: 14px; color: #6b6b73">Precio<input type="number" inputmode="numeric" min="0" step="500" value="{{p.precio}}" aria-label="Precio de {{p.nombre}}" onInput="{{p.onPrecio}}" style="width: 120px; min-height: 44px; padding: 0 10px; border: 1px solid #d6d6dc; border-radius: 10px; font: inherit; font-size: 16px; color: #1b1b1f"></label>
+<span style="display: inline-flex; align-items: center; gap: 8px; font-size: 14px">Agotado<button type="button" role="switch" aria-checked="{{p.ag}}" aria-label="Agotado: {{p.nombre}}" onClick="{{p.toggleAg}}" style="{{p.swAg}}"><span style="{{p.kAg}}"></span></button></span>
+<span style="display: inline-flex; align-items: center; gap: 8px; font-size: 14px">Visible<button type="button" role="switch" aria-checked="{{p.vis}}" aria-label="Visible: {{p.nombre}}" onClick="{{p.toggleVis}}" style="{{p.swVis}}"><span style="{{p.kVis}}"></span></button></span>
+</div></div></sc-for>
+</section></sc-if>
+<sc-if value="{{tabPagina}}" hint-placeholder-val="{{ false }}"><section style="background: #fff; border-radius: 18px; padding: clamp(16px, 3vw, 24px); box-shadow: 0 1px 2px rgba(0,0,0,0.06); display: flex; flex-direction: column; gap: 14px">
+<h2 style="margin: 0; font-size: 20px">Aviso en la página</h2>
+<label style="display: flex; flex-direction: column; gap: 6px; font-weight: 700">Se muestra arriba, en una franja de color<textarea rows="2" placeholder="Ej.: Hoy cerramos a las 6 p. m. · Envío gratis en Cabecera" onInput="{{onAvisoNeg}}" style="width: 100%; box-sizing: border-box; min-height: 48px; padding: 0 14px; border: 1px solid #d6d6dc; border-radius: 12px; background: #fff; color: #1b1b1f; font: inherit; font-size: 16px; min-height: 76px; padding: 12px 14px; resize: vertical">{{avisoNeg}}</textarea></label>
+<sc-if value="{{hayCampos}}" hint-placeholder-val="{{ true }}"><h2 style="margin: 8px 0 0; font-size: 20px">Datos del día</h2>
+<sc-for list="{{campos}}" as="c" hint-placeholder-count="2"><label style="display: flex; flex-direction: column; gap: 6px; font-weight: 700">{{c.l}}<input type="{{c.t}}" value="{{c.v}}" onInput="{{c.on}}" style="width: 100%; box-sizing: border-box; min-height: 48px; padding: 0 14px; border: 1px solid #d6d6dc; border-radius: 12px; background: #fff; color: #1b1b1f; font: inherit; font-size: 16px"></label></sc-for></sc-if>
+</section></sc-if>
+<p style="margin: 0; color: #6b6b73; font-size: 14px">En la página real, el panel pide usuario y contraseña y los cambios quedan guardados para todos los visitantes.</p>
+</main>
+</div></sc-if>
+<style>
+.lg-splash{animation:lgout 460ms cubic-bezier(0.23,1,0.32,1) 1450ms forwards;cursor:pointer}
+.lg-splash svg{width:min(78vw,420px);height:auto;overflow:visible}
+.lg-splash *{transform-box:fill-box;transform-origin:center}
+@keyframes lgout{to{opacity:0;visibility:hidden}}
+@keyframes lgdraw{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}
+@keyframes lgup{from{opacity:0;transform:translateY(16px)}}
+@keyframes lgfade{from{opacity:0}}
+@keyframes lgpop{0%{opacity:0;transform:scale(0.55)}70%{opacity:1;transform:scale(1.06)}100%{transform:scale(1)}}
+@keyframes lgdrop{0%{opacity:0;transform:translateY(-70px)}60%{opacity:1;transform:translateY(6px)}80%{transform:translateY(-3px)}100%{transform:translateY(0)}}
+@keyframes lgleft{from{opacity:0;transform:translateX(-36px)}}
+@keyframes lgright{from{opacity:0;transform:translateX(36px)}}
+@keyframes lgspin{from{opacity:0;transform:rotate(-120deg) scale(0.6)}}
+@keyframes lgflick{0%,100%{transform:scaleY(1) skewX(0)}30%{transform:scaleY(1.08) skewX(-3deg)}60%{transform:scaleY(0.95) skewX(2deg)}}
+@keyframes lgripple{from{opacity:0.9;transform:scale(0.2)}to{opacity:0;transform:scale(1.7)}}
+@keyframes lgwipe{from{clip-path:inset(0 100% 0 0)}to{clip-path:inset(0 0 0 0)}}
+@keyframes lgstamp{0%{opacity:0;transform:scale(1.8) rotate(-8deg)}60%{opacity:1;transform:scale(0.94) rotate(-4deg)}100%{transform:scale(1) rotate(-4deg)}}
+.d{stroke-dasharray:1;stroke-dashoffset:1;animation:lgdraw 900ms cubic-bezier(0.65,0,0.35,1) forwards}
+@media (prefers-reduced-motion:reduce){.lg-splash{animation-delay:700ms}.lg-splash *{animation:none !important;stroke-dashoffset:0 !important;opacity:1}}
+</style><sc-if value="{{intro}}" hint-placeholder-val="{{ false }}"><div class="lg-splash" onClick="{{saltarIntro}}" style="position: fixed; inset: 0; z-index: 95; display: grid; place-items: center; background: #f2efe9; color: #23262b"><svg viewBox="0 0 320 220" role="img" aria-label="Rocío">
+<path d="M160 22c18 26 30 42 30 58a30 30 0 0 1-60 0c0-16 12-32 30-58z" fill="#6f8371" style="animation: lgdrop 700ms cubic-bezier(0.23,1,0.32,1) 80ms both"/>
+<ellipse cx="160" cy="122" rx="40" ry="8" fill="none" stroke="#6f8371" stroke-width="2" style="animation: lgripple 900ms ease-out 620ms both"/>
+<ellipse cx="160" cy="122" rx="40" ry="8" fill="none" stroke="#6f8371" stroke-width="2" style="animation: lgripple 900ms ease-out 820ms both"/>
+<text x="160" y="178" text-anchor="middle" font-family="'Cormorant Garamond', serif" font-size="60" font-style="italic" fill="#23262b" style="animation: lgup 700ms cubic-bezier(0.23,1,0.32,1) 650ms both">Rocío</text>
+<text x="160" y="206" text-anchor="middle" font-family="Jost, sans-serif" font-size="14" letter-spacing="5" fill="#6f8371" style="animation: lgfade 500ms cubic-bezier(0.23,1,0.32,1) 950ms both">CUIDADO DE LA PIEL</text></svg></div></sc-if>
+<sc-if value="{{hayAviso}}" hint-placeholder-val="{{ false }}"><div role="status" style="position: fixed; z-index: 72; left: 50%; bottom: calc(24px + env(safe-area-inset-bottom, 0px)); transform: translateX(-50%); width: max-content; max-width: calc(100% - 32px); padding: 12px 18px; border-radius: 999px; background: #111; color: #fff; font: 600 14px 'Manrope', system-ui, sans-serif; box-shadow: 0 12px 30px rgba(0,0,0,0.35)">{{aviso}}</div></sc-if>
+<sc-if value="{{hayPreview}}" hint-placeholder-val="{{ false }}">
+<div onClick="{{cerrarPreview}}" style="position: fixed; inset: 0; z-index: 70; background: rgba(0,0,0,0.55)"></div>
+<div role="dialog" aria-modal="true" aria-label="Vista previa del mensaje" style="position: fixed; z-index: 71; left: 50%; top: 50%; transform: translate(-50%, -50%); width: min(420px, calc(100% - 32px)); max-height: calc(100% - 48px); overflow-y: auto; border-radius: 22px; background: #efeae2; color: #111; font-family: 'Manrope', system-ui, sans-serif; box-shadow: 0 30px 80px rgba(0,0,0,0.35)">
+<div style="display: flex; align-items: center; gap: 12px; padding: 14px 16px; background: #1f5c4a; color: #fff; border-radius: 22px 22px 0 0">
+<span style="flex: none; width: 38px; height: 38px; border-radius: 50%; background: rgba(255,255,255,0.2); display: grid; place-items: center; font-weight: 800">R</span>
+<div style="flex: 1; min-width: 0"><p style="margin: 0; font-weight: 700">Rocío</p><p style="margin: 0; font-size: 13px; opacity: 0.85">Así le llega tu mensaje al negocio</p></div>
+<button type="button" onClick="{{cerrarPreview}}" aria-label="Cerrar" style="flex: none; width: 40px; height: 40px; border: 0; border-radius: 999px; background: rgba(255,255,255,0.18); color: #fff; font-size: 20px; cursor: pointer">×</button>
+</div>
+<div style="padding: 18px 16px; display: flex; flex-direction: column; gap: 12px">
+<div style="align-self: flex-end; max-width: 92%; background: #d9fdd3; padding: 12px 14px; border-radius: 14px 4px 14px 14px; font-size: 15px; line-height: 1.45; white-space: pre-wrap; overflow-wrap: anywhere">{{preview}}</div>
+<p style="margin: 0; font-size: 13px; color: #555; text-align: center">En la página del negocio real, este botón abre su WhatsApp con el mensaje ya escrito.</p>
+<a href="../#contacto" style="min-height: 50px; border-radius: 999px; background: #24342C; color: #F4EFE7; font-weight: 800; text-decoration: none; display: flex; align-items: center; justify-content: center">Quiero una página así</a>
+</div>
+</div>
+</sc-if>
+</template>
+<noscript><p style="padding:24px;font-family:system-ui">Activa JavaScript para ver este diseño.</p></noscript>
+<script>window.FOTOS = {"torta de chocolate": "photo-1606890737304-57a1ca8a5b62", "torta de zanahoria": "photo-1602095459485-3dc39c9b79f2", "torta de fresas": "photo-1602663491496-73f07481dbea", "torta red velvet": "photo-1779885580435-949062b1abb3", "cheesecake": "photo-1695088957420-c3b97d1f1138", "flan": "photo-1702728109878-c61a98d80491", "vasitos de postre": "photo-1567691334394-c0d00a7716db", "cupcakes": "photo-1614707267537-b85aaf00c4b7", "cupcakes de vainilla": "photo-1519869325930-281384150729", "galletas": "photo-1634188023615-7e08901193b6", "torta de pisos": "photo-1771305145464-01a595836294", "mesa de postres": "photo-1508349307373-ab2edc239589", "repostero decorando una torta": 8477963, "vestido de lino": "photo-1747396206869-75ea57b325ce", "vestido beige": "photo-1762395500128-2af29da28c3c", "vestido largo": "photo-1688597168941-cc8ec4839069", "blusa blanca": "photo-1713881676551-b16f22ce4719", "camisas de lino": "photo-1713881587420-113c1c43e28a", "pantalón blanco": "photo-1779400203775-3baef1c33090", "falda gris": "photo-1626325138381-c6b2309e3da4", "conjunto": "photo-1690085028725-481caf2f27db", "sacos tejidos": "photo-1759873821397-433b7ea0eb7c", "perchero con prendas de lino": "photo-1769107805465-bfd41863f1a0", "prendas dobladas con cabuya": 6461512, "labiales": "photo-1773372238338-f26460145162", "labial rojo": "photo-1626895872564-b691b6877b83", "muestras de labial": "photo-1702306757444-82fd5cc0d934", "paleta de sombras": "photo-1547934659-7fa699ef3ce0", "pestañina": "photo-1631214540553-ff044a3ff1d4", "base líquida": "photo-1557205465-f3762edea6d3", "rubor": "photo-1560130055-e3306e04884b", "sérum": "photo-1713768704571-6aeb0d0e5105", "kit de maquillaje": 7290611, "brochas": "photo-1757990939518-61d786ea1684", "maquillaje y brochas": 7290711, "bandeja de sushi": "photo-1553621042-f6e147245754", "combo familiar": "photo-1636425730695-febe95eda12e", "roll acevichado": "photo-1579871494447-9811cf80d66c", "roll flameado": "photo-1562158074-d49fbeffcc91", "roll flameado en primer plano": 3338501, "roll vegetariano": "photo-1562158074-1602c2f19a08", "nigiri": "photo-1562707786-7d2b807961c4", "frasco de sérum sobre piedra": "photo-1713768704571-6aeb0d0e5105", "aceite": "photo-1669281393011-c335050cf0e9", "bálsamo": "photo-1549153052-247abe00d6d9", "gel limpiador": "photo-1745141063798-7fa04698ea80", "kimono de lino": "photo-1764298493197-a1c1cce57800", "short de lino": "photo-1728817935296-daaa4d05a194", "top de tiras": "photo-1774005906344-57048d3f5856", "pantalón palazzo": "photo-1580651214613-f4692d6d138f", "vestido midi verde": "photo-1784385412837-21833a169aff", "bolso de paja": "photo-1524679813234-66a389fe1a42", "sombrero de paja": "photo-1728920585150-4a56461e7eec", "sandalias de cuero": "photo-1585120824848-8a5cd41493d2", "banner lino playa": "photo-1577900232413-d4009bb81e73", "banner taller costura": "photo-1606501126768-b78d4569d3f9", "hoodie": "photo-1578768079052-aa76e52ff62e", "modelo con hoodie lima": "photo-1618924250113-e162305ac8cd", "camiseta estampada": "photo-1678872844677-d650b788709b", "camiseta negra": "photo-1583743814966-8936f5b7be1a", "gorra": "photo-1777455163870-a846a5ca98af", "pantalón cargo": "photo-1766575696324-5b65330f23c2", "bolso tote": "photo-1544816155-12df9643f363", "chaqueta de jean": "photo-1611312449408-fcece27cdbb7", "jogger negro": "photo-1789110519894-e56e4db1f0c1", "tenis blancos": "photo-1695073621086-aa692bc32a3d", "medias": "photo-1631024724206-6ccc65ab31bd", "riñonera": "photo-1620786514684-ff35b5aae55e", "chaqueta varsity": "photo-1663374723561-885d23959717", "banner calle grafiti": "photo-1473225071450-1f1462d5aa92", "banner skate": "photo-1763044937746-489a96193362", "corrector": "photo-1599733589046-10c005739ef9", "polvo compacto": "photo-1737014892220-4123c7e020a1", "iluminador": "photo-1580694500583-21a6189e6b56", "delineador": "photo-1595550912256-b24059bb08e8", "gloss": "photo-1758605456769-7f3d0939f623", "banner maquillaje": "photo-1761864293811-d6e937225df4", "banner rostro": "photo-1596205521983-9c372fb3d4f1", "sérum vitamina c": "photo-1638609269435-1b4421f8585c", "crema": "photo-1631438420064-8f1b2b52b2e6", "protector solar": "photo-1657023828553-18c23601c4d7", "tónico": "photo-1576426863848-c21f53c60b19", "contorno de ojos": "photo-1608068811588-3a67006b7489", "mascarilla": "photo-1596755389378-c31d21fd1273", "agua micelar": "photo-1656147961287-3f91d30e086e", "banner skincare": "photo-1616750819456-5cdee9b85d22", "macarons": "photo-1558326567-98ae2405596b", "choux": "photo-1703529021659-d4d45c62f483", "tartaleta": "photo-1778448699282-ec9834cb5812", "tarta de limón": "photo-1630151317982-42427bad4303", "pavlova": "photo-1761637604365-d57cb1ab6f67", "mousse": "photo-1673551494277-92204546b504", "caja de regalo": "photo-1622071726728-c32575ae96a3", "carne oreada": "photo-1678684279246-96e6afb970f2", "cabrito": "photo-1625631980644-062c9a959279", "mute": "photo-1783153978844-3d4dbbc06f94", "empanadas": "photo-1624128082323-beb6b8b508db", "arepa": "photo-1619683909216-820c3bc64b67", "guarapo": "photo-1534353473418-4cfa6c56fd38", "cortado": "photo-1534687941688-651ccaafbff8", "bocadillo": "photo-1693399991519-bef70bed19a2", "mesa con carne oreada, arepa y guarapo": "photo-1760322328049-91bb196d41d9", "gyozas": "photo-1738681336104-608b4e7dc3b0", "limonada": "photo-1507281549113-040fcfef650e", "pareja caminando al atardecer en barichara": "photo-1641938567172-7cc5f67e5d2a", "pareja con el cañón de fondo": "photo-1683937957396-0b07e7547b0f", "pareja en calle empedrada": "photo-1758883425030-816d6fa19641", "anillos sobre piedra": "photo-1622398925373-3f91b1e275f5", "evento corporativo": "photo-1768508947825-0a63f7c46a2b", "familia en el parque": "photo-1663579169532-60a3d830464a", "platos desde arriba": "photo-1547573854-74d2a71d0826", "retrato con luz de ventana": "photo-1621444243620-8d254adbfd40", "salón con luces": "photo-1723832348105-2e69f948135a", "sala antes": "photo-1630699375895-fe5996d163ee", "sala luminosa": "photo-1632829882891-5047ccc421bc", "cocina": "photo-1484154218962-a197022b5858", "habitación": "photo-1774311237295-a65a4c1ff38a", "barra de café": "photo-1567880905822-56f8e06fe630", "terraza": "photo-1658288435034-dadaad151fcd", "arepas rellenas": "photo-1776730240636-97103991cec4", "changua": "photo-1574885198468-488944bf9b89", "pandebono": "photo-1559141680-d0bd7bc5af84", "postre de natas": "photo-1622814651041-b9a3c54d60ab", "vestido negro de lino": "photo-1585487000376-31e93cfda351", "camisa azul de lino": "photo-1713881842156-3d9ef36418cc", "camiseta blanca oversize": "photo-1627225924765-552d49cf47ad", "sudadera gris": "photo-1554568218-ffd1e72a2151", "banner sushi": "photo-1502364271109-0a9a75a2a9df", "banner postres": "photo-1534432182912-63863115e106", "éclair": "photo-1774119649906-c82806125e23", "ramen": "photo-1612927601601-6638404737ce", "jugo de mora": "photo-1766232584434-caccfb0fcf14", "hormigas culonas": "photo-1674669520816-c3c5615dfe51", "fade": "photo-1593702275687-f8b402bf1fb5", "barberia": "photo-1759134198561-e2041049419c", "banner merengue": "photo-1774988949080-7b3b494a7348", "banner fogon": "photo-1547573854-74d2a71d0826"};</script>
+<script src="../dc-lite.js"></script>
+<script>
+
+class Component extends DCLogic {
+  constructor(props) { super(props); this.state = { plan: 'integral', items: {}, count: 0, cartOpen: false, preview: '' }; }
+  cart(all, titulo) {
+    const s = this.state;
+    const fmt = (n) => '$' + n.toLocaleString('es-CO');
+    this.f = this.f || { nombre: '', celular: '', modo: 'Domicilio', direccion: '', barrio: '', pago: 'Nequi', entrega: '', notas: '' };
+    const items = s.items || {};
+    const lines = all.filter((p) => items[p.id]).map((p) => ({ ...p, qty: items[p.id], sub: p.precio * items[p.id] }));
+    const total = lines.reduce((a, l) => a + l.sub, 0);
+    const set = (id, d) => { const it = { ...items }; it[id] = Math.max(0, (it[id] || 0) + d); if (!it[id]) delete it[id]; this.setState({ items: it, count: Object.values(it).reduce((a, b) => a + b, 0) }); };
+    const f = this.f;
+    const msg = () => {
+      const out = ['[DEMO] ' + titulo, ''];
+      lines.forEach((l) => out.push('• ' + l.qty + ' × ' + l.nombre + ' — ' + fmt(l.sub)));
+      out.push('', 'Total: ' + fmt(total), '');
+      out.push('Nombre: ' + f.nombre.trim());
+      if (f.celular.trim()) out.push('Celular: ' + f.celular.trim());
+      out.push(f.modo === 'Domicilio' ? 'Entrega: domicilio a ' + f.direccion.trim() + (f.barrio.trim() ? ', ' + f.barrio.trim() : '') : 'Entrega: recoge en el local');
+      out.push('Pago: ' + f.pago);
+      if (f.entrega) out.push('Fecha y hora: ' + f.entrega.replace('T', ' '));
+      if (f.notas.trim()) out.push('Notas: ' + f.notas.trim());
+      return out.join('\n');
+    };
+    const campo = (k) => (e) => { this.f[k] = e && e.target ? e.target.value : ''; };
+    return {
+      cartOpen: !!s.cartOpen, toggleCart: () => this.setState({ cartOpen: !s.cartOpen, cartError: '' }), cerrarCart: () => this.setState({ cartOpen: false }),
+      cartLines: lines.map((l) => ({ nombre: l.nombre, qty: String(l.qty), sub: fmt(l.sub), mas: () => set(l.id, 1), menos: () => set(l.id, -1), aria: 'Quitar uno de ' + l.nombre, ariaMas: 'Agregar uno de ' + l.nombre })),
+      cartVacio: lines.length === 0, cartLleno: lines.length > 0, cartTotal: fmt(total),
+      cartError: s.cartError || '', hayCartError: !!s.cartError,
+      onNombre: campo('nombre'), onCelular: campo('celular'), onDireccion: campo('direccion'), onBarrio: campo('barrio'), onEntrega: campo('entrega'), onNotas: campo('notas'),
+      onModo: campo('modo'), onPago: campo('pago'),
+      enviar: (e) => {
+        if (e && e.preventDefault) e.preventDefault();
+        if (!f.nombre.trim()) { this.setState({ cartError: 'Escribe tu nombre para armar el pedido.' }); return; }
+        if (f.modo === 'Domicilio' && !f.direccion.trim()) { this.setState({ cartError: 'Para domicilio necesitamos la dirección.' }); return; }
+        this.setState({ preview: msg(), cartOpen: false, cartError: '' });
+      }
+    };
+  }
+  renderVals() {
+    const s = this.state;
+    if (!this.__intro) this.__intro = setTimeout(() => this.setState({ introDone: true }), 1950);
+    const fmt = (n) => '$' + n.toLocaleString('es-CO');
+    const RAW = [{"id": "l1", "paso": "Limpiar", "piel": ["mixta", "grasa", "sensible"], "nombre": "Gel limpiador suave", "foto": "gel limpiador", "precio": 48000, "bg": "#e4e0d6", "img": "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20400%20400%22%20preserveAspectRatio%3D%22xMidYMid%20slice%22%3E%3Cdefs%3E%3ClinearGradient%20id%3D%22g%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%220%22%20y2%3D%221%22%3E%3Cstop%20offset%3D%220%22%20stop-color%3D%22%23eae7e0%22%2F%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%23e4e0d6%22%2F%3E%3C%2FlinearGradient%3E%3CradialGradient%20id%3D%22l%22%20cx%3D%22.3%22%20cy%3D%22.25%22%20r%3D%22.8%22%3E%3Cstop%20offset%3D%220%22%20stop-color%3D%22%23fff%22%20stop-opacity%3D%22.35%22%2F%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%23fff%22%20stop-opacity%3D%220%22%2F%3E%3C%2FradialGradient%3E%3C%2Fdefs%3E%3Crect%20width%3D%22400%22%20height%3D%22400%22%20fill%3D%22url%28%23g%29%22%2F%3E%3Cellipse%20cx%3D%22200%22%20cy%3D%22330%22%20rx%3D%22110%22%20ry%3D%2218%22%20fill%3D%22%23000%22%20opacity%3D%22.13%22%2F%3E%3Cpath%20d%3D%22M130%20290%20L150%2090%20H250%20L270%20290%20Z%22%20fill%3D%22%23ccdcbb%22%2F%3E%3Crect%20x%3D%22160%22%20y%3D%22290%22%20width%3D%2280%22%20height%3D%2230%22%20rx%3D%226%22%20fill%3D%22%238fb26a%22%2F%3E%3Crect%20x%3D%22165%22%20y%3D%22150%22%20width%3D%2270%22%20height%3D%2280%22%20rx%3D%224%22%20fill%3D%22%23fff%22%20opacity%3D%22.75%22%2F%3E%3Crect%20width%3D%22400%22%20height%3D%22400%22%20fill%3D%22url%28%23l%29%22%2F%3E%3C%2Fsvg%3E", "cat": "limpiar", "desc": "Paso limpiar · piel mixta, grasa, sensible"}, {"id": "l2", "paso": "Limpiar", "piel": ["seca"], "nombre": "Aceite desmaquillante", "foto": "aceite", "precio": 56000, "bg": "#ebe4d4", "img": "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20400%20400%22%20preserveAspectRatio%3D%22xMidYMid%20slice%22%3E%3Cdefs%3E%3ClinearGradient%20id%3D%22g%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%220%22%20y2%3D%221%22%3E%3Cstop%20offset%3D%220%22%20stop-color%3D%22%23f0eade%22%2F%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%23ebe4d4%22%2F%3E%3C%2FlinearGradient%3E%3CradialGradient%20id%3D%22l%22%20cx%3D%22.3%22%20cy%3D%22.25%22%20r%3D%22.8%22%3E%3Cstop%20offset%3D%220%22%20stop-color%3D%22%23fff%22%20stop-opacity%3D%22.35%22%2F%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%23fff%22%20stop-opacity%3D%220%22%2F%3E%3C%2FradialGradient%3E%3C%2Fdefs%3E%3Crect%20width%3D%22400%22%20height%3D%22400%22%20fill%3D%22url%28%23g%29%22%2F%3E%3Cellipse%20cx%3D%22200%22%20cy%3D%22330%22%20rx%3D%22110%22%20ry%3D%2218%22%20fill%3D%22%23000%22%20opacity%3D%22.13%22%2F%3E%3Crect%20x%3D%22150%22%20y%3D%22170%22%20width%3D%22100%22%20height%3D%22150%22%20rx%3D%2218%22%20fill%3D%22%23e0a070%22%20opacity%3D%22.9%22%2F%3E%3Crect%20x%3D%22170%22%20y%3D%22138%22%20width%3D%2260%22%20height%3D%2236%22%20rx%3D%226%22%20fill%3D%22%232a2a2a%22%2F%3E%3Crect%20x%3D%22185%22%20y%3D%2290%22%20width%3D%2230%22%20height%3D%2252%22%20rx%3D%2215%22%20fill%3D%22%231a1a1a%22%2F%3E%3Crect%20x%3D%22160%22%20y%3D%22210%22%20width%3D%2280%22%20height%3D%2254%22%20rx%3D%224%22%20fill%3D%22%23fff%22%20opacity%3D%22.85%22%2F%3E%3Crect%20x%3D%22160%22%20y%3D%22180%22%20width%3D%2210%22%20height%3D%22110%22%20rx%3D%225%22%20fill%3D%22%23fff%22%20opacity%3D%22.3%22%2F%3E%3Crect%20width%3D%22400%22%20height%3D%22400%22%20fill%3D%22url%28%23l%29%22%2F%3E%3C%2Fsvg%3E", "cat": "limpiar", "desc": "Paso limpiar · piel seca"}, {"id": "t1", "paso": "Tratar", "piel": ["mixta", "grasa"], "nombre": "Sérum niacinamida 10 %", "foto": "sérum", "precio": 69000, "bg": "#dfe3da", "img": "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20400%20400%22%20preserveAspectRatio%3D%22xMidYMid%20slice%22%3E%3Cdefs%3E%3ClinearGradient%20id%3D%22g%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%220%22%20y2%3D%221%22%3E%3Cstop%20offset%3D%220%22%20stop-color%3D%22%23e7eae3%22%2F%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%23dfe3da%22%2F%3E%3C%2FlinearGradient%3E%3CradialGradient%20id%3D%22l%22%20cx%3D%22.3%22%20cy%3D%22.25%22%20r%3D%22.8%22%3E%3Cstop%20offset%3D%220%22%20stop-color%3D%22%23fff%22%20stop-opacity%3D%22.35%22%2F%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%23fff%22%20stop-opacity%3D%220%22%2F%3E%3C%2FradialGradient%3E%3C%2Fdefs%3E%3Crect%20width%3D%22400%22%20height%3D%22400%22%20fill%3D%22url%28%23g%29%22%2F%3E%3Cellipse%20cx%3D%22200%22%20cy%3D%22330%22%20rx%3D%22110%22%20ry%3D%2218%22%20fill%3D%22%23000%22%20opacity%3D%22.13%22%2F%3E%3Crect%20x%3D%22150%22%20y%3D%22170%22%20width%3D%22100%22%20height%3D%22150%22%20rx%3D%2218%22%20fill%3D%22%23e0a070%22%20opacity%3D%22.9%22%2F%3E%3Crect%20x%3D%22170%22%20y%3D%22138%22%20width%3D%2260%22%20height%3D%2236%22%20rx%3D%226%22%20fill%3D%22%232a2a2a%22%2F%3E%3Crect%20x%3D%22185%22%20y%3D%2290%22%20width%3D%2230%22%20height%3D%2252%22%20rx%3D%2215%22%20fill%3D%22%231a1a1a%22%2F%3E%3Crect%20x%3D%22160%22%20y%3D%22210%22%20width%3D%2280%22%20height%3D%2254%22%20rx%3D%224%22%20fill%3D%22%23fff%22%20opacity%3D%22.85%22%2F%3E%3Crect%20x%3D%22160%22%20y%3D%22180%22%20width%3D%2210%22%20height%3D%22110%22%20rx%3D%225%22%20fill%3D%22%23fff%22%20opacity%3D%22.3%22%2F%3E%3Crect%20width%3D%22400%22%20height%3D%22400%22%20fill%3D%22url%28%23l%29%22%2F%3E%3C%2Fsvg%3E", "cat": "tratar", "desc": "Paso tratar · piel mixta, grasa"}, {"id": "t2", "paso": "Tratar", "piel": ["seca", "sensible"], "nombre": "Sérum vitamina C suave", "foto": "sérum vitamina C", "precio": 78000, "bg": "#f0e3cf", "img": "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20400%20400%22%20preserveAspectRatio%3D%22xMidYMid%20slice%22%3E%3Cdefs%3E%3ClinearGradient%20id%3D%22g%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%220%22%20y2%3D%221%22%3E%3Cstop%20offset%3D%220%22%20stop-color%3D%22%23f3eadb%22%2F%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%23f0e3cf%22%2F%3E%3C%2FlinearGradient%3E%3CradialGradient%20id%3D%22l%22%20cx%3D%22.3%22%20cy%3D%22.25%22%20r%3D%22.8%22%3E%3Cstop%20offset%3D%220%22%20stop-color%3D%22%23fff%22%20stop-opacity%3D%22.35%22%2F%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%23fff%22%20stop-opacity%3D%220%22%2F%3E%3C%2FradialGradient%3E%3C%2Fdefs%3E%3Crect%20width%3D%22400%22%20height%3D%22400%22%20fill%3D%22url%28%23g%29%22%2F%3E%3Cellipse%20cx%3D%22200%22%20cy%3D%22330%22%20rx%3D%22110%22%20ry%3D%2218%22%20fill%3D%22%23000%22%20opacity%3D%22.13%22%2F%3E%3Crect%20x%3D%22150%22%20y%3D%22170%22%20width%3D%22100%22%20height%3D%22150%22%20rx%3D%2218%22%20fill%3D%22%23e0a070%22%20opacity%3D%22.9%22%2F%3E%3Crect%20x%3D%22170%22%20y%3D%22138%22%20width%3D%2260%22%20height%3D%2236%22%20rx%3D%226%22%20fill%3D%22%232a2a2a%22%2F%3E%3Crect%20x%3D%22185%22%20y%3D%2290%22%20width%3D%2230%22%20height%3D%2252%22%20rx%3D%2215%22%20fill%3D%22%231a1a1a%22%2F%3E%3Crect%20x%3D%22160%22%20y%3D%22210%22%20width%3D%2280%22%20height%3D%2254%22%20rx%3D%224%22%20fill%3D%22%23fff%22%20opacity%3D%22.85%22%2F%3E%3Crect%20x%3D%22160%22%20y%3D%22180%22%20width%3D%2210%22%20height%3D%22110%22%20rx%3D%225%22%20fill%3D%22%23fff%22%20opacity%3D%22.3%22%2F%3E%3Crect%20width%3D%22400%22%20height%3D%22400%22%20fill%3D%22url%28%23l%29%22%2F%3E%3C%2Fsvg%3E", "cat": "tratar", "desc": "Paso tratar · piel seca, sensible"}, {"id": "h1", "paso": "Hidratar", "piel": ["mixta", "grasa", "sensible"], "nombre": "Crema ligera de día", "foto": "crema", "precio": 64000, "bg": "#ece6db", "img": "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20400%20400%22%20preserveAspectRatio%3D%22xMidYMid%20slice%22%3E%3Cdefs%3E%3ClinearGradient%20id%3D%22g%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%220%22%20y2%3D%221%22%3E%3Cstop%20offset%3D%220%22%20stop-color%3D%22%23f0ece4%22%2F%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%23ece6db%22%2F%3E%3C%2FlinearGradient%3E%3CradialGradient%20id%3D%22l%22%20cx%3D%22.3%22%20cy%3D%22.25%22%20r%3D%22.8%22%3E%3Cstop%20offset%3D%220%22%20stop-color%3D%22%23fff%22%20stop-opacity%3D%22.35%22%2F%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%23fff%22%20stop-opacity%3D%220%22%2F%3E%3C%2FradialGradient%3E%3C%2Fdefs%3E%3Crect%20width%3D%22400%22%20height%3D%22400%22%20fill%3D%22url%28%23g%29%22%2F%3E%3Cellipse%20cx%3D%22200%22%20cy%3D%22330%22%20rx%3D%22110%22%20ry%3D%2218%22%20fill%3D%22%23000%22%20opacity%3D%22.13%22%2F%3E%3Crect%20x%3D%22110%22%20y%3D%22220%22%20width%3D%22180%22%20height%3D%22100%22%20rx%3D%2220%22%20fill%3D%22%23cbd2cb%22%2F%3E%3Crect%20x%3D%22104%22%20y%3D%22184%22%20width%3D%22192%22%20height%3D%2246%22%20rx%3D%2214%22%20fill%3D%22%237d8f7f%22%2F%3E%3Crect%20x%3D%22140%22%20y%3D%22250%22%20width%3D%22120%22%20height%3D%2236%22%20rx%3D%224%22%20fill%3D%22%23fff%22%20opacity%3D%22.8%22%2F%3E%3Crect%20width%3D%22400%22%20height%3D%22400%22%20fill%3D%22url%28%23l%29%22%2F%3E%3C%2Fsvg%3E", "cat": "hidratar", "desc": "Paso hidratar · piel mixta, grasa, sensible"}, {"id": "h2", "paso": "Hidratar", "piel": ["seca"], "nombre": "Bálsamo de noche", "foto": "bálsamo", "precio": 70000, "bg": "#e6e1d8", "img": "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20400%20400%22%20preserveAspectRatio%3D%22xMidYMid%20slice%22%3E%3Cdefs%3E%3ClinearGradient%20id%3D%22g%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%220%22%20y2%3D%221%22%3E%3Cstop%20offset%3D%220%22%20stop-color%3D%22%23ece8e1%22%2F%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%23e6e1d8%22%2F%3E%3C%2FlinearGradient%3E%3CradialGradient%20id%3D%22l%22%20cx%3D%22.3%22%20cy%3D%22.25%22%20r%3D%22.8%22%3E%3Cstop%20offset%3D%220%22%20stop-color%3D%22%23fff%22%20stop-opacity%3D%22.35%22%2F%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%23fff%22%20stop-opacity%3D%220%22%2F%3E%3C%2FradialGradient%3E%3C%2Fdefs%3E%3Crect%20width%3D%22400%22%20height%3D%22400%22%20fill%3D%22url%28%23g%29%22%2F%3E%3Cellipse%20cx%3D%22200%22%20cy%3D%22330%22%20rx%3D%22110%22%20ry%3D%2218%22%20fill%3D%22%23000%22%20opacity%3D%22.13%22%2F%3E%3Crect%20x%3D%22110%22%20y%3D%22220%22%20width%3D%22180%22%20height%3D%22100%22%20rx%3D%2220%22%20fill%3D%22%23cbd2cb%22%2F%3E%3Crect%20x%3D%22104%22%20y%3D%22184%22%20width%3D%22192%22%20height%3D%2246%22%20rx%3D%2214%22%20fill%3D%22%237d8f7f%22%2F%3E%3Crect%20x%3D%22140%22%20y%3D%22250%22%20width%3D%22120%22%20height%3D%2236%22%20rx%3D%224%22%20fill%3D%22%23fff%22%20opacity%3D%22.8%22%2F%3E%3Crect%20width%3D%22400%22%20height%3D%22400%22%20fill%3D%22url%28%23l%29%22%2F%3E%3C%2Fsvg%3E", "cat": "hidratar", "desc": "Paso hidratar · piel seca"}, {"id": "p1", "paso": "Proteger", "piel": ["seca", "mixta", "grasa", "sensible"], "nombre": "Protector solar SPF 50", "foto": "protector solar", "precio": 72000, "bg": "#efe7d2", "img": "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20400%20400%22%20preserveAspectRatio%3D%22xMidYMid%20slice%22%3E%3Cdefs%3E%3ClinearGradient%20id%3D%22g%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%220%22%20y2%3D%221%22%3E%3Cstop%20offset%3D%220%22%20stop-color%3D%22%23f3eddd%22%2F%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%23efe7d2%22%2F%3E%3C%2FlinearGradient%3E%3CradialGradient%20id%3D%22l%22%20cx%3D%22.3%22%20cy%3D%22.25%22%20r%3D%22.8%22%3E%3Cstop%20offset%3D%220%22%20stop-color%3D%22%23fff%22%20stop-opacity%3D%22.35%22%2F%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%23fff%22%20stop-opacity%3D%220%22%2F%3E%3C%2FradialGradient%3E%3C%2Fdefs%3E%3Crect%20width%3D%22400%22%20height%3D%22400%22%20fill%3D%22url%28%23g%29%22%2F%3E%3Cellipse%20cx%3D%22200%22%20cy%3D%22330%22%20rx%3D%22110%22%20ry%3D%2218%22%20fill%3D%22%23000%22%20opacity%3D%22.13%22%2F%3E%3Cpath%20d%3D%22M130%20290%20L150%2090%20H250%20L270%20290%20Z%22%20fill%3D%22%23c4ccc5%22%2F%3E%3Crect%20x%3D%22160%22%20y%3D%22290%22%20width%3D%2280%22%20height%3D%2230%22%20rx%3D%226%22%20fill%3D%22%237d8f7f%22%2F%3E%3Crect%20x%3D%22165%22%20y%3D%22150%22%20width%3D%2270%22%20height%3D%2280%22%20rx%3D%224%22%20fill%3D%22%23fff%22%20opacity%3D%22.75%22%2F%3E%3Crect%20width%3D%22400%22%20height%3D%22400%22%20fill%3D%22url%28%23l%29%22%2F%3E%3C%2Fsvg%3E", "cat": "proteger", "desc": "Paso proteger · piel seca, mixta, grasa, sensible"}, {"id": "x1", "paso": "Extra", "piel": [], "nombre": "Tónico calmante de rosas", "desc": "Equilibra después de limpiar.", "foto": "tónico", "precio": 52000, "cat": "tratar", "bg": "#ece2dc", "tag": "Nuevo", "img": "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20400%20500%22%20preserveAspectRatio%3D%22xMidYMid%20slice%22%3E%3Cdefs%3E%3CradialGradient%20id%3D%22l%22%20cx%3D%22.3%22%20cy%3D%22.2%22%20r%3D%22.9%22%3E%3Cstop%20offset%3D%220%22%20stop-color%3D%22%23fff%22%20stop-opacity%3D%22.45%22/%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%23fff%22%20stop-opacity%3D%220%22/%3E%3C/radialGradient%3E%3C/defs%3E%3Crect%20width%3D%22400%22%20height%3D%22500%22%20fill%3D%22%23ece2dc%22/%3E%3Crect%20width%3D%22400%22%20height%3D%22500%22%20fill%3D%22url%28%23l%29%22/%3E%3C/svg%3E"}, {"id": "x2", "paso": "Extra", "piel": [], "nombre": "Contorno de ojos cafeína", "desc": "Desinflama y aclara ojeras.", "foto": "contorno de ojos", "precio": 66000, "cat": "tratar", "bg": "#e8e4dc", "tag": "", "img": "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20400%20500%22%20preserveAspectRatio%3D%22xMidYMid%20slice%22%3E%3Cdefs%3E%3CradialGradient%20id%3D%22l%22%20cx%3D%22.3%22%20cy%3D%22.2%22%20r%3D%22.9%22%3E%3Cstop%20offset%3D%220%22%20stop-color%3D%22%23fff%22%20stop-opacity%3D%22.45%22/%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%23fff%22%20stop-opacity%3D%220%22/%3E%3C/radialGradient%3E%3C/defs%3E%3Crect%20width%3D%22400%22%20height%3D%22500%22%20fill%3D%22%23e8e4dc%22/%3E%3Crect%20width%3D%22400%22%20height%3D%22500%22%20fill%3D%22url%28%23l%29%22/%3E%3C/svg%3E"}, {"id": "x3", "paso": "Extra", "piel": [], "nombre": "Mascarilla de arcilla", "desc": "Una vez por semana, poros limpios.", "foto": "mascarilla", "precio": 58000, "cat": "limpiar", "bg": "#e0dcd2", "tag": "", "img": "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20400%20500%22%20preserveAspectRatio%3D%22xMidYMid%20slice%22%3E%3Cdefs%3E%3CradialGradient%20id%3D%22l%22%20cx%3D%22.3%22%20cy%3D%22.2%22%20r%3D%22.9%22%3E%3Cstop%20offset%3D%220%22%20stop-color%3D%22%23fff%22%20stop-opacity%3D%22.45%22/%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%23fff%22%20stop-opacity%3D%220%22/%3E%3C/radialGradient%3E%3C/defs%3E%3Crect%20width%3D%22400%22%20height%3D%22500%22%20fill%3D%22%23e0dcd2%22/%3E%3Crect%20width%3D%22400%22%20height%3D%22500%22%20fill%3D%22url%28%23l%29%22/%3E%3C/svg%3E"}, {"id": "x4", "paso": "Extra", "piel": [], "nombre": "Agua micelar 400 ml", "desc": "Desmaquilla sin frotar.", "foto": "agua micelar", "precio": 39000, "cat": "limpiar", "bg": "#e6eaea", "tag": "Más vendido", "img": "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20400%20500%22%20preserveAspectRatio%3D%22xMidYMid%20slice%22%3E%3Cdefs%3E%3CradialGradient%20id%3D%22l%22%20cx%3D%22.3%22%20cy%3D%22.2%22%20r%3D%22.9%22%3E%3Cstop%20offset%3D%220%22%20stop-color%3D%22%23fff%22%20stop-opacity%3D%22.45%22/%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%23fff%22%20stop-opacity%3D%220%22/%3E%3C/radialGradient%3E%3C/defs%3E%3Crect%20width%3D%22400%22%20height%3D%22500%22%20fill%3D%22%23e6eaea%22/%3E%3Crect%20width%3D%22400%22%20height%3D%22500%22%20fill%3D%22url%28%23l%29%22/%3E%3C/svg%3E"}, {"id": "x5", "paso": "Extra", "piel": [], "nombre": "Kit rutina completa", "desc": "Los cuatro pasos con 12 % menos.", "foto": "banner skincare", "precio": 229000, "cat": "kits", "bg": "#dfe3da", "tag": "", "antes": 261000, "img": "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20400%20500%22%20preserveAspectRatio%3D%22xMidYMid%20slice%22%3E%3Cdefs%3E%3CradialGradient%20id%3D%22l%22%20cx%3D%22.3%22%20cy%3D%22.2%22%20r%3D%22.9%22%3E%3Cstop%20offset%3D%220%22%20stop-color%3D%22%23fff%22%20stop-opacity%3D%22.45%22/%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%23fff%22%20stop-opacity%3D%220%22/%3E%3C/radialGradient%3E%3C/defs%3E%3Crect%20width%3D%22400%22%20height%3D%22500%22%20fill%3D%22%23dfe3da%22/%3E%3Crect%20width%3D%22400%22%20height%3D%22500%22%20fill%3D%22url%28%23l%29%22/%3E%3C/svg%3E"}];
+    const ADM = s.adm || {};
+    const all = RAW.filter((p) => !(ADM[p.id] || {}).oculto).map((p) => { const o = ADM[p.id] || {}; return { ...p, precio: o.precio != null ? o.precio : p.precio, agotado: !!o.agotado, nombre: o.agotado ? p.nombre + ' · agotado' : p.nombre }; });
+    const NOTES = {"esencia": "Esencia · sin página web: Instagram, WhatsApp Business y página de enlaces, ordenados.", "presencia": "Presencia · una página con lo más pedido y pedido directo por WhatsApp.", "impulso": "Impulso · la página de Presencia, Google Maps, redes ordenadas y plantillas de contenido.", "integral": "Integral · todo Impulso más el armador de rutinas, la tienda completa y bolsa por WhatsApp."};
+    const isIntegral = s.plan === 'integral';
+    const simple = s.plan === 'presencia' || s.plan === 'impulso';
+    const dark = (on) => `flex: none; min-height: 44px; padding: 8px 16px; border: 0; border-radius: 999px; font: inherit; font-size: 15px; cursor: pointer; white-space: nowrap; background: ${on ? '#fff' : 'rgba(255,255,255,0.12)'}; color: ${on ? '#121212' : '#fff'}; font-weight: ${on ? 700 : 500}`;
+    const addItem = (id) => { if ((ADM[id] || {}).agotado) { this.setState({ aviso: 'Ese producto está agotado por hoy.' }); clearTimeout(this.__t); this.__t = setTimeout(() => this.setState({ aviso: '' }), 2600); return; } const it = { ...(s.items || {}) }; it[id] = (it[id] || 0) + 1; this.setState({ items: it, count: Object.values(it).reduce((a, b) => a + b, 0) }); };
+    const addCustom = (id, nombre, precio) => { const it = { ...(s.items || {}) }; it[id] = (it[id] || 0) + 1; this.setState({ custom: { ...(s.custom || {}), [id]: { id, nombre, precio } }, items: it, count: Object.values(it).reduce((a, b) => a + b, 0) }); };
+    const allC = all.concat(Object.values(s.custom || {}));
+    const enCarrito = (id) => !!(s.items && s.items[id]);
+    const ADMC = [];
+    const CFG = s.cfg || {};
+    const cf = {}; ADMC.forEach((c) => { cf['cf_' + c.k] = CFG[c.k] != null ? CFG[c.k] : c.v; });
+    if (s.preview && s.preview !== this.__lp) { this.__lp = s.preview; (this.__bandeja = this.__bandeja || []).unshift({ t: s.preview.replace(/^\[DEMO\]\s*/, ''), h: new Date().toLocaleTimeString('es-CO', { hour: 'numeric', minute: '2-digit' }) }); }
+    const SEEDS = [{ t: "Pedido de Laura M.: 1 × {a}, 2 × {b}. Domicilio a Cabecera, Cra 33 #48-20. Pago: Nequi.".replace('{a}', (RAW[0] || {}).nombre || '').replace('{b}', (RAW[1] || {}).nombre || ''), h: '9:12 a. m.', ej: true }];
+    const BANDEJA = (this.__bandeja || []).concat(SEEDS);
+    const ATD = s.atendidos || {};
+    const TAB = s.ptab || 'pedidos';
+    const chipT = (on) => 'min-height: 44px; padding: 0 18px; border: 0; border-radius: 999px; font: inherit; font-weight: 700; cursor: pointer; white-space: nowrap; background: ' + (on ? '#1b1b1f' : 'transparent') + '; color: ' + (on ? '#fff' : '#1b1b1f');
+    const sw = (on) => 'position: relative; flex: none; width: 52px; height: 32px; border: 0; border-radius: 999px; cursor: pointer; transition: background-color 160ms ease; background: ' + (on ? '#1f9d55' : '#c9c9cf');
+    const knob = (on) => 'position: absolute; top: 4px; left: 4px; width: 24px; height: 24px; border-radius: 50%; background: #fff; box-shadow: 0 1px 3px rgba(0,0,0,.3); transition: transform 200ms cubic-bezier(0.23,1,0.32,1); transform: translateX(' + (on ? '20px' : '0') + ')';
+    const setAdm = (id, k, v) => { const a = { ...(s.adm || {}) }; a[id] = { ...(a[id] || {}), [k]: v }; this.setState({ adm: a }); };
+    const nAgot = RAW.filter((p) => (ADM[p.id] || {}).agotado).length, nOcul = RAW.filter((p) => (ADM[p.id] || {}).oculto).length;
+    const pendientes = BANDEJA.filter((m, i) => !ATD[i]).length;
+    const panel = {
+      ...cf,
+      panelOpen: !!s.panelOpen, abrirPanel: () => this.setState({ panelOpen: true, menuOpen: false }), cerrarPanel: () => this.setState({ panelOpen: false }),
+      ptabs: [['pedidos', "Pedidos"], ['productos', 'Productos'], ['pagina', 'Página']].filter((t) => t[0] !== 'productos' || RAW.length).map(([k, l]) => ({ l: l + (k === 'pedidos' && pendientes ? ' · ' + pendientes : ''), on: String(TAB === k), pick: () => this.setState({ ptab: k }), style: chipT(TAB === k) })),
+      tabPedidos: TAB === 'pedidos', tabProductos: TAB === 'productos', tabPagina: TAB === 'pagina',
+      stats: [[String(pendientes), 'Por atender'], [String(BANDEJA.length - pendientes), 'Atendidos']].concat(RAW.length ? [[String(RAW.length - nOcul), 'Productos visibles'], [String(nAgot), 'Agotados']] : []).map(([n, l]) => ({ n, l })),
+      bandeja: BANDEJA.map((m, i) => ({ t: m.t, h: m.h + (m.ej ? ' · ejemplo' : ''), est: ATD[i] ? 'Atendido' : 'Nuevo', estStyle: 'padding: 4px 10px; border-radius: 999px; font-size: 13px; font-weight: 800; background: ' + (ATD[i] ? '#e6f4ea' : '#fff1d6') + '; color: ' + (ATD[i] ? '#17663a' : '#8a5300'), btn: ATD[i] ? 'Marcar como nuevo' : 'Marcar atendido', marcar: () => this.setState({ atendidos: { ...ATD, [i]: !ATD[i] } }) })),
+      prodsAdm: RAW.map((p) => { const o = ADM[p.id] || {}; const ag = !!o.agotado, vis = !o.oculto; return { nombre: p.nombre, img: p.img, bg: p.bg, precio: String(o.precio != null ? o.precio : p.precio), ver: fmt(o.precio != null ? o.precio : p.precio),
+        onPrecio: (e) => { const v = Number(e && e.target ? e.target.value : '') || 0; if (v > 0) setAdm(p.id, 'precio', v); },
+        ag: String(ag), vis: String(vis), swAg: sw(ag), swVis: sw(vis), kAg: knob(ag), kVis: knob(vis),
+        toggleAg: () => setAdm(p.id, 'agotado', !ag), toggleVis: () => setAdm(p.id, 'oculto', vis), fila: 'display: grid; grid-template-columns: 56px minmax(0, 1fr); gap: 10px 14px; align-items: center; padding: 14px 0; border-top: 1px solid #ececef; opacity: ' + (vis ? 1 : 0.55) }; }),
+      avisoNeg: CFG.aviso || '', hayAvisoNeg: !!(CFG.aviso || '').trim(),
+      onAvisoNeg: (e) => this.setState({ cfg: { ...CFG, aviso: e && e.target ? e.target.value : '' } }),
+      campos: ADMC.map((c) => ({ l: c.l, t: c.t, v: String(cf['cf_' + c.k]), on: (e) => this.setState({ cfg: { ...CFG, [c.k]: e && e.target ? e.target.value : '' } }) })),
+      hayCampos: ADMC.length > 0,
+    };
+    const base = {
+      ...panel,
+      ...this.cart(allC, "Pedido para Rocío"),
+      isEsencia: s.plan === 'esencia', isWeb: s.plan !== 'esencia', isIntegral, simple, hasRedes: s.plan === 'impulso' || isIntegral,
+      planNote: NOTES[s.plan], count: String(s.count || 0),
+      plans: ['esencia', 'presencia', 'impulso', 'integral'].map((k) => ({ label: k.charAt(0).toUpperCase() + k.slice(1), on: String(s.plan === k), style: dark(s.plan === k), pick: () => this.setState({ plan: k }) })),
+      msgGeneral: '[DEMO] Hola Rocío, quiero más información.',
+      igCells: all.concat(all).slice(0, 9).map((p) => ({ bg: p.bg }))
+    };
+    const PIELES = [["seca", "Seca", "Tirante, a veces se descama"], ["mixta", "Mixta", "Brilla en la zona T"], ["grasa", "Grasa", "Brilla todo el día"], ["sensible", "Sensible", "Se enrojece fácil"]];
+    const piel = s.piel || 'mixta';
+    const momento = isIntegral ? (s.momento || 'Mañana') : 'Mañana';
+    const rutCompleta = ['Limpiar', 'Tratar', 'Hidratar', 'Proteger'].map((paso) => all.find((p) => p.paso === paso && p.piel.includes(piel)));
+    const rutNoche = [rutCompleta[0], rutCompleta[1], all.find((p) => p.id === 'h2')];
+    const rut = rutCompleta;
+    const suelto = rut.reduce((a, p) => a + p.precio, 0);
+    const combo = Math.round(suelto * 0.88 / 1000) * 1000;
+    const enRutina = rut.every((p) => enCarrito(p.id));
+
+    const TCATS = [["limpiar", "Limpiar"], ["tratar", "Tratar"], ["hidratar", "Hidratar"], ["proteger", "Proteger"], ["kits", "Kits"]];
+    const tcat = s.tcat || 'todo';
+    const tvis = isIntegral ? (tcat === 'todo' ? all : all.filter((p) => p.cat === tcat)) : all.slice(0, 8);
+    const tchip = (on) => 'flex: none; min-height: 44px; padding: 0 20px; border-radius: 999px; font: inherit; font-size: 15px; cursor: pointer; border: 1px solid ' + (on ? 'var(--ink)' : 'color-mix(in srgb, var(--ink) 20%, transparent)') + '; background: ' + (on ? 'var(--ink)' : 'rgba(255,255,255,.55)') + '; color: ' + (on ? 'var(--bg)' : 'var(--ink)');
+    const titem = (p) => ({ ...p, precio: fmt(p.precio), antesTxt: p.antes ? fmt(p.antes) : '', badge: p.antes ? '-' + Math.round((1 - p.precio / p.antes) * 100) + ' %' : (p.tag || ''), hayBadge: !!(p.antes || p.tag), add: () => addItem(p.id), btn: enCarrito(p.id) ? 'En la bolsa ✓' : 'Agregar', btnOn: enCarrito(p.id) ? 'opacity: .85' : '', msg: '[DEMO] Hola Rocío, quiero pedir: ' + p.nombre });
+    const TIENDA = { tcats: [['todo', 'Todo']].concat(TCATS).map(([k, l]) => ({ l, on: String(tcat === k), style: tchip(tcat === k), pick: () => this.setState({ tcat: k }) })), tienda1: tvis.slice(0, 8).map(titem), tienda2: tvis.slice(8).map(titem), hayTienda2: tvis.length > 8, nTienda: String(tvis.length) };
+    return {
+      ...base,
+      ...TIENDA,
+      menuOpen: !!s.menuOpen, menuItems: s.menuItems || [],
+      abrirMenu: () => { const items = (typeof document === 'undefined' ? [] : [...document.querySelectorAll('[data-menu]')]).filter((el) => el.getClientRects().length).map((el) => ({ l: el.getAttribute('data-menu'), id: el.id })); this.setState({ menuOpen: true, menuItems: [{ l: 'Inicio', id: '' }].concat(items) }); },
+      cerrarMenu: () => this.setState({ menuOpen: false }),
+      irA: (e) => { if (e && e.preventDefault) e.preventDefault(); const id = e && e.currentTarget ? e.currentTarget.getAttribute('data-ir') : ''; this.setState({ menuOpen: false }); setTimeout(() => { const el = id && document.getElementById(id); if (el) el.scrollIntoView({ behavior: 'smooth', block: 'start' }); else window.scrollTo({ top: 0, behavior: 'smooth' }); }, 40); },
+      aviso: s.aviso || '', hayAviso: !!s.aviso,
+      verRed: (e) => { if (e && e.preventDefault) e.preventDefault(); const a = e && e.currentTarget; const red = (a && a.getAttribute('data-red')) || 'perfil'; this.setState({ aviso: 'En la página real, este botón abre el ' + red + ' del negocio.' }); clearTimeout(this.__t); this.__t = setTimeout(() => this.setState({ aviso: '' }), 2600); },
+      preview: s.preview || '', hayPreview: !!s.preview, cerrarPreview: () => this.setState({ preview: '' }),
+      verMensaje: (e) => {
+        if (e && e.preventDefault) e.preventDefault();
+        const a = e && e.currentTarget;
+        let m = (a && a.getAttribute('data-msg')) || '[DEMO] Hola, quiero más información.';
+        if (a && a.hasAttribute('data-form') && a.parentElement) {
+          const extra = [...a.parentElement.querySelectorAll('label')].map((l) => { const f = l.querySelector('input, select'); const t = (l.childNodes[0] && l.childNodes[0].textContent || '').trim(); return f && f.value ? t + ': ' + f.value.replace('T', ' ') : ''; }).filter(Boolean);
+          if (extra.length) m += '\n' + extra.join('\n');
+        }
+        this.setState({ preview: m, cartOpen: false });
+      },
+      intro: !s.introDone, saltarIntro: () => this.setState({ introDone: true }),
+      pieles: PIELES.map(([k, l, d]) => ({ l, d, on: String(piel === k), pick: () => this.setState({ piel: k }), style: `min-height: 84px; padding: 14px 18px; border: 0; text-align: left; font: inherit; cursor: pointer; background: ${piel === k ? '#23262b' : '#e3ddd2'}; color: ${piel === k ? '#f2efe9' : '#23262b'}` })),
+      rutina: (momento === 'Noche' ? rutNoche : rutCompleta).map((p) => ({ ...p, precio: fmt(p.precio) })),
+      momentos: ['Mañana', 'Noche'].map((m) => ({ l: m, on: String(momento === m), pick: () => this.setState({ momento: m }), style: `min-height: 42px; padding: 0 18px; border: 0; font: inherit; font-weight: 600; cursor: pointer; background: ${momento === m ? '#23262b' : 'transparent'}; color: ${momento === m ? '#f2efe9' : '#23262b'}` })),
+      pielNombre: PIELES.find((x) => x[0] === piel)[1].toLowerCase(),
+      suelto: fmt(suelto), combo: fmt(combo),
+      addRutina: () => { const it = { ...(s.items || {}) }; rut.forEach((p) => { it[p.id] = (it[p.id] || 0) + 1; }); this.setState({ items: it, count: Object.values(it).reduce((a, b) => a + b, 0) }); },
+      rutinaBtn: enRutina ? 'RUTINA EN TU BOLSA ✓' : 'AGREGAR LA RUTINA',
+      msgRutina: '[DEMO] Hola Rocío, quiero la rutina para piel ' + PIELES.find((x) => x[0] === piel)[1].toLowerCase() + ' (' + fmt(combo) + ').',
+
+    };
+  }
+}
+
+mountDC('tpl', 'app', Component, {});
+</script>
+</body>
+</html>

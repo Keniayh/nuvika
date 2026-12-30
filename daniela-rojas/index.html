@@ -1,0 +1,400 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Daniela Rojas · diseño interior · Nuvika</title>
+<meta name="description" content="Deslizas y ves el mismo espacio antes y después. Mira cómo quedaría en cada plan.">
+<link rel="canonical" href="https://nuvika.netlify.app/daniela-rojas/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Nuvika">
+<meta property="og:locale" content="es_CO">
+<meta property="og:url" content="https://nuvika.netlify.app/daniela-rojas/">
+<meta property="og:title" content="Daniela Rojas · Diseñadora de interiores — diseño de Nuvika">
+<meta property="og:description" content="Deslizas y ves el mismo espacio antes y después. Mira cómo quedaría en cada plan.">
+<meta property="og:image" content="https://nuvika.netlify.app/og/daniela-rojas.jpg">
+<meta property="og:image:secure_url" content="https://nuvika.netlify.app/og/daniela-rojas.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Daniela Rojas · Diseñadora de interiores — diseño de Nuvika">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Daniela Rojas · Diseñadora de interiores — diseño de Nuvika">
+<meta name="twitter:description" content="Deslizas y ves el mismo espacio antes y después. Mira cómo quedaría en cada plan.">
+<meta name="twitter:image" content="https://nuvika.netlify.app/og/daniela-rojas.jpg">
+<meta name="theme-color" content="#24342C">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link href="https://fonts.googleapis.com/css2?family=Gloock&amp;family=Manrope:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#efe9e1}
+a{color:inherit}
+
+.g-prod{display:grid;grid-template-columns:repeat(var(--cols,3),minmax(0,1fr))}
+.g-3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr))}
+.g-2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}
+.row-np{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:4px 12px}
+.chips{display:flex;gap:6px;overflow-x:auto;scrollbar-width:none;padding-bottom:4px}
+.chips::-webkit-scrollbar{display:none}
+.chips>*{flex:none}
+.clamp2{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+h1,h2,h3{overflow-wrap:break-word}
+@media (max-width:900px){.g-prod{grid-template-columns:repeat(2,minmax(0,1fr))!important;column-gap:14px!important;row-gap:36px!important}.g-3{grid-template-columns:1fr}.g-prod h3{font-size:19px!important}}
+@media (max-width:640px){.g-2{grid-template-columns:1fr}section,header,footer{padding-left:20px!important;padding-right:20px!important}.hide-sm{display:none!important}}
+::selection{background:#8a6a4f;color:#fff}html{scrollbar-color:#8a6a4f transparent}:focus-visible{outline:2px solid #8a6a4f;outline-offset:3px}
+.proy{grid-template-columns:minmax(0,280px) minmax(0,1fr)}@media (max-width:640px){.proy{grid-template-columns:96px minmax(0,1fr)}}
+.ba{position:relative;aspect-ratio:16/10;overflow:hidden;border-radius:14px;--pos:50%}
+.ba img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.ba .despues{clip-path:inset(0 0 0 var(--pos))}
+.ba .linea{position:absolute;top:0;bottom:0;left:var(--pos);width:3px;margin-left:-1.5px;background:#fff;box-shadow:0 0 0 1px rgba(0,0,0,.08)}
+.ba .linea::after{content:"";position:absolute;top:50%;left:50%;width:44px;height:44px;margin:-22px 0 0 -22px;border-radius:50%;background:#fff;box-shadow:0 6px 20px rgba(0,0,0,.25)}
+.ba input{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:ew-resize;margin:0;touch-action:pan-y}
+@media (max-width:640px){.ba{aspect-ratio:4/5}}
+</style>
+<script>if(/[?&]embed/.test(location.search))document.documentElement.classList.add('embed')</script>
+<style>.embed [data-chrome]{display:none!important}html{-webkit-tap-highlight-color:transparent;-webkit-text-size-adjust:100%;scroll-behavior:smooth}button,a{touch-action:manipulation}input,select,textarea{font-size:16px}button{-webkit-user-select:none;user-select:none}@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important;animation:none!important}}</style>
+</head>
+<body>
+<div id="app"></div>
+<template id="tpl">
+<div style="font-family: 'Manrope', system-ui, sans-serif; color: #2b2723; background: #efe9e1; font-size: 17px; line-height: 1.65">
+<div data-chrome="1" style="background: #24342C; color: #F4EFE7; font-family: 'Manrope', system-ui, sans-serif; font-size: 13px; padding: 8px 16px; display: flex; flex-wrap: wrap; justify-content: center; gap: 4px 14px; align-items: center">
+<a href="../" style="text-decoration: none; font-weight: 700; letter-spacing: 0.14em">NUVIKA</a>
+<span style="opacity: 0.75">Diseño de muestra · negocio ficticio</span>
+<a href="../#contacto" style="font-weight: 700; color: #F4EFE7">Quiero uno así para mi negocio</a>
+</div>
+<div data-chrome="1" style="background: #121212; color: #fff; font-family: 'Manrope', system-ui, sans-serif; padding: 10px 16px 12px; display: flex; flex-direction: column; align-items: center; gap: 8px">
+<div role="group" aria-label="Ver este diseño en cada plan" class="chips" style="max-width: 100%; align-items: center">
+<span style="font-size: 13px; opacity: 0.7; padding-right: 4px">Ver por plan</span>
+<sc-for list="{{plans}}" as="pl" hint-placeholder-count="4"><button type="button" onClick="{{pl.pick}}" aria-pressed="{{pl.on}}" style="{{pl.style}}">{{pl.label}}</button></sc-for>
+</div>
+<span style="font-size: 13px; opacity: 0.75; text-align: center; max-width: 70ch">{{planNote}}</span>
+<sc-if value="{{isIntegral}}" hint-placeholder-val="{{ true }}"><button type="button" onClick="{{abrirPanel}}" style="min-height: 40px; padding: 0 16px; border: 0; border-radius: 999px; background: #fff; color: #121212; font: inherit; font-size: 14px; font-weight: 800; cursor: pointer; display: inline-flex; align-items: center; gap: 8px"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><rect x="3" y="3" width="7" height="9" rx="1.5"/><rect x="14" y="3" width="7" height="5" rx="1.5"/><rect x="14" y="12" width="7" height="9" rx="1.5"/><rect x="3" y="16" width="7" height="5" rx="1.5"/></svg>Ver panel del negocio</button></sc-if>
+</div>
+<sc-if value="{{hayAvisoNeg}}" hint-placeholder-val="{{ false }}"><div role="note" style="background: #8a6a4f; color: #fff; padding: 12px 20px; text-align: center; font-weight: 700; font-size: 16px">{{avisoNeg}}</div></sc-if>
+<sc-if value="{{isEsencia}}" hint-placeholder-val="{{ false }}">
+<section style="max-width: 1180px; margin: 0 auto; padding: 88px 32px; display: flex; flex-wrap: wrap; gap: 56px; align-items: center">
+<div style="flex: 1 1 380px; min-width: 0; display: flex; flex-direction: column; gap: 16px">
+<h1 style="margin: 0; font-family: 'Gloock', serif; font-size: clamp(38px, 4.8vw, 66px); line-height: 1; letter-spacing: -0.02em">Así quedaría el Instagram de Daniela</h1>
+<p style="margin: 0; font-size: 19px; max-width: 44ch">Antes y después fijados, proyectos en destacadas y respuestas rápidas para agendar visita.</p>
+<p style="margin: 0; opacity: 0.8">Bio clara · enlace directo a WhatsApp · historias destacadas · WhatsApp Business con catálogo · página de enlaces · guía de contenido y capacitación.</p>
+</div>
+<div style="flex: 0 1 380px; width: 100%; max-width: 380px; margin: 0 auto; background: #fff; color: #111; border-radius: 34px; padding: 22px 16px 16px; font-family: system-ui, sans-serif; box-shadow: 0 30px 60px rgba(0,0,0,0.12)">
+<p style="margin: 0 0 14px; font-weight: 700; text-align: center">danielarojas.interiores</p>
+<div style="display: flex; align-items: center; gap: 16px; margin-bottom: 12px">
+<span style="flex: none; width: 76px; height: 76px; border-radius: 50%; background: #8a6a4f; color: #fff; display: grid; place-items: center; font-family: 'Gloock', serif; font-size: 22px; font-weight: 700">DR</span>
+<div style="flex: 1; display: flex; justify-content: space-around; text-align: center; font-size: 13px"><p style="margin: 0"><strong style="display: block; font-size: 16px">146</strong>publicaciones</p><p style="margin: 0"><strong style="display: block; font-size: 16px">3.210</strong>seguidores</p></div>
+</div>
+<p style="margin: 0 0 12px; font-size: 14px; line-height: 1.4"><strong style="display: block">Daniela Rojas · Diseño interior</strong>Espacios tranquilos para vivir y trabajar. Visitas en el área metropolitana ↓<br><span style="color:#00376b;font-weight:600">wa.me/danielarojas</span></p>
+<div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 6px; margin-bottom: 14px"><span style="background: #efefef; border-radius: 8px; padding: 7px; text-align: center; font-size: 13px; font-weight: 600">Seguir</span><span style="background: #1f8f4e; color: #fff; border-radius: 8px; padding: 7px; text-align: center; font-size: 13px; font-weight: 600">WhatsApp</span></div>
+<div style="display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 2px">
+<sc-for list="{{igCells}}" as="c" hint-placeholder-count="9"><div style="aspect-ratio: 1; background: {{c.bg}}"></div></sc-for>
+</div>
+</div>
+</section>
+</sc-if>
+<sc-if value="{{isWeb}}" hint-placeholder-val="{{ true }}">
+<header style="max-width: 1200px; margin: 0 auto; padding: 20px 32px; display: flex; align-items: center; gap: 16px"><span style="font-family: 'Gloock', serif; font-size: 24px; margin-right: auto">Daniela Rojas</span><a href="#" onClick="{{verMensaje}}" data-msg="[DEMO] Hola Daniela, quiero una visita para mi espacio." style="font-weight: 700">Solicitar visita</a></header>
+<section style="max-width: 1200px; margin: 0 auto; padding: 24px 32px 40px">
+<h1 style="margin: 0 0 24px; font-family: 'Gloock', serif; font-weight: 400; font-size: clamp(44px, 6vw, 92px); line-height: 1; max-width: 16ch">Desliza y mira el mismo espacio, antes y después</h1>
+<div class="ba" data-ba="1">
+<img src="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20400%20400%22%20preserveAspectRatio%3D%22xMidYMid%20slice%22%3E%3Cdefs%3E%3ClinearGradient%20id%3D%22g%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%220%22%20y2%3D%221%22%3E%3Cstop%20offset%3D%220%22%20stop-color%3D%22%23b3ada5%22%2F%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%239a9288%22%2F%3E%3C%2FlinearGradient%3E%3CradialGradient%20id%3D%22l%22%20cx%3D%22.3%22%20cy%3D%22.25%22%20r%3D%22.8%22%3E%3Cstop%20offset%3D%220%22%20stop-color%3D%22%23fff%22%20stop-opacity%3D%22.35%22%2F%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%23fff%22%20stop-opacity%3D%220%22%2F%3E%3C%2FradialGradient%3E%3C%2Fdefs%3E%3Crect%20width%3D%22400%22%20height%3D%22400%22%20fill%3D%22url%28%23g%29%22%2F%3E%3Crect%20y%3D%22270%22%20width%3D%22400%22%20height%3D%22130%22%20fill%3D%22%23878077%22%2F%3E%3Crect%20x%3D%22250%22%20y%3D%2260%22%20width%3D%22110%22%20height%3D%22150%22%20fill%3D%22%23fff%22%20opacity%3D%22.7%22%2F%3E%3Cpath%20d%3D%22M305%2060%20V210%20M250%20135%20H360%22%20stroke%3D%22%238a837a%22%20stroke-width%3D%225%22%2F%3E%3Crect%20x%3D%2250%22%20y%3D%22200%22%20width%3D%22200%22%20height%3D%2280%22%20rx%3D%2214%22%20fill%3D%22%236b665f%22%2F%3E%3Crect%20x%3D%2240%22%20y%3D%22185%22%20width%3D%2240%22%20height%3D%2295%22%20rx%3D%2214%22%20fill%3D%22%235f5a54%22%2F%3E%3Crect%20x%3D%22220%22%20y%3D%22185%22%20width%3D%2240%22%20height%3D%2295%22%20rx%3D%2214%22%20fill%3D%22%235f5a54%22%2F%3E%3Crect%20x%3D%2270%22%20y%3D%22170%22%20width%3D%2260%22%20height%3D%2245%22%20rx%3D%2210%22%20fill%3D%22%23f4efe6%22%2F%3E%3Crect%20x%3D%22140%22%20y%3D%22175%22%20width%3D%2255%22%20height%3D%2240%22%20rx%3D%2210%22%20fill%3D%22%23d4b36a%22%2F%3E%3Cellipse%20cx%3D%22300%22%20cy%3D%22300%22%20rx%3D%2260%22%20ry%3D%2212%22%20fill%3D%22%23000%22%20opacity%3D%22.1%22%2F%3E%3Crect%20x%3D%22290%22%20y%3D%22225%22%20width%3D%2220%22%20height%3D%2275%22%20fill%3D%22%238a6a4f%22%2F%3E%3Ccircle%20cx%3D%22300%22%20cy%3D%22215%22%20r%3D%2234%22%20fill%3D%22%236f8a4f%22%2F%3E%3Crect%20width%3D%22400%22%20height%3D%22400%22%20fill%3D%22url%28%23l%29%22%2F%3E%3C%2Fsvg%3E" alt="Sala antes de la remodelación" data-label="sala antes" style="filter: grayscale(0.6) brightness(0.85)">
+<img class="despues" src="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20400%20400%22%20preserveAspectRatio%3D%22xMidYMid%20slice%22%3E%3Cdefs%3E%3ClinearGradient%20id%3D%22g%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%220%22%20y2%3D%221%22%3E%3Cstop%20offset%3D%220%22%20stop-color%3D%22%23eee4d8%22%2F%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%23e9dccb%22%2F%3E%3C%2FlinearGradient%3E%3CradialGradient%20id%3D%22l%22%20cx%3D%22.3%22%20cy%3D%22.25%22%20r%3D%22.8%22%3E%3Cstop%20offset%3D%220%22%20stop-color%3D%22%23fff%22%20stop-opacity%3D%22.35%22%2F%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%23fff%22%20stop-opacity%3D%220%22%2F%3E%3C%2FradialGradient%3E%3C%2Fdefs%3E%3Crect%20width%3D%22400%22%20height%3D%22400%22%20fill%3D%22url%28%23g%29%22%2F%3E%3Crect%20y%3D%22270%22%20width%3D%22400%22%20height%3D%22130%22%20fill%3D%22%23cdc1b2%22%2F%3E%3Crect%20x%3D%22250%22%20y%3D%2260%22%20width%3D%22110%22%20height%3D%22150%22%20fill%3D%22%23fff%22%20opacity%3D%22.7%22%2F%3E%3Cpath%20d%3D%22M305%2060%20V210%20M250%20135%20H360%22%20stroke%3D%22%23d1c6b6%22%20stroke-width%3D%225%22%2F%3E%3Crect%20x%3D%2250%22%20y%3D%22200%22%20width%3D%22200%22%20height%3D%2280%22%20rx%3D%2214%22%20fill%3D%22%23a39a8e%22%2F%3E%3Crect%20x%3D%2240%22%20y%3D%22185%22%20width%3D%2240%22%20height%3D%2295%22%20rx%3D%2214%22%20fill%3D%22%2390887d%22%2F%3E%3Crect%20x%3D%22220%22%20y%3D%22185%22%20width%3D%2240%22%20height%3D%2295%22%20rx%3D%2214%22%20fill%3D%22%2390887d%22%2F%3E%3Crect%20x%3D%2270%22%20y%3D%22170%22%20width%3D%2260%22%20height%3D%2245%22%20rx%3D%2210%22%20fill%3D%22%23f4efe6%22%2F%3E%3Crect%20x%3D%22140%22%20y%3D%22175%22%20width%3D%2255%22%20height%3D%2240%22%20rx%3D%2210%22%20fill%3D%22%23d4b36a%22%2F%3E%3Cellipse%20cx%3D%22300%22%20cy%3D%22300%22%20rx%3D%2260%22%20ry%3D%2212%22%20fill%3D%22%23000%22%20opacity%3D%22.1%22%2F%3E%3Crect%20x%3D%22290%22%20y%3D%22225%22%20width%3D%2220%22%20height%3D%2275%22%20fill%3D%22%238a6a4f%22%2F%3E%3Ccircle%20cx%3D%22300%22%20cy%3D%22215%22%20r%3D%2234%22%20fill%3D%22%236f8a4f%22%2F%3E%3Crect%20width%3D%22400%22%20height%3D%22400%22%20fill%3D%22url%28%23l%29%22%2F%3E%3C%2Fsvg%3E" alt="Sala después de la remodelación" data-label="sala luminosa">
+<span class="linea" aria-hidden="true"></span>
+<span style="position: absolute; left: 14px; top: 14px; padding: 6px 12px; border-radius: 999px; background: rgba(43,39,35,0.75); color: #fff; font-size: 14px; font-weight: 700">Antes</span>
+<span style="position: absolute; right: 14px; top: 14px; padding: 6px 12px; border-radius: 999px; background: rgba(255,255,255,0.85); font-size: 14px; font-weight: 700">Después</span>
+<input type="range" min="0" max="100" value="50" aria-label="Comparar antes y después" onInput="{{deslizar}}">
+</div>
+</section>
+<section style="max-width: 1200px; margin: 0 auto; padding: 40px 32px 88px; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr)); gap: 28px 56px" id="proyecto" data-menu="El proyecto">
+<h2 style="margin: 0; font-family: 'Gloock', serif; font-weight: 400; font-size: clamp(32px, 4vw, 52px); line-height: 1.05">Apartamento en Cabecera · 78 m²</h2>
+<div style="display: grid; gap: 18px">
+<p style="margin: 0"><strong>Lo que había:</strong> una sala oscura, muebles grandes que tapaban la ventana y nada de guardado.</p>
+<p style="margin: 0"><strong>Lo que hicimos:</strong> muebles a la medida del espacio, colores claros y una repisa larga que ordena todo.</p>
+<p style="margin: 0"><strong>En cuánto:</strong> seis semanas, por etapas, sin que la familia tuviera que salir de la casa.</p>
+</div>
+</section>
+<sc-if value="{{isIntegral}}" hint-placeholder-val="{{ true }}">
+<section style="background: #e2d8ca" id="mas" data-menu="Más proyectos"><div style="max-width: 1200px; margin: 0 auto; padding: 88px 32px">
+<h2 style="margin: 0 0 24px; font-family: 'Gloock', serif; font-weight: 400; font-size: clamp(32px, 4vw, 52px)">Más proyectos</h2>
+<sc-for list="{{otros}}" as="o" hint-placeholder-count="4">
+<div class="proy" style="display: grid; gap: clamp(14px, 3vw, 24px); align-items: center; padding: 18px 0; border-top: 1px solid #cbbfae">
+<div style="position: relative; aspect-ratio: 4 / 3; overflow: hidden; border-radius: 10px; background: {{o.bg}}"><img src="{{o.img}}" alt="{{o.foto}}" data-label="{{o.foto}}" loading="lazy" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover"></div>
+<div style="min-width: 0"><h3 style="margin: 0 0 6px; font-family: 'Gloock', serif; font-weight: 400; font-size: clamp(20px, 5vw, 26px); overflow-wrap: anywhere">{{o.t}}</h3><p style="margin: 0; opacity: 0.8">{{o.d}}</p></div>
+</div>
+</sc-for>
+</div></section>
+<section style="max-width: 1200px; margin: 0 auto; padding: 88px 32px" id="calcula" data-menu="Calcula tu proyecto">
+<div style="border-radius: 14px; background: #fff; box-shadow: 0 30px 60px rgba(43,39,35,0.12); padding: clamp(24px, 5vw, 56px); display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 320px), 1fr)); gap: 36px; align-items: center">
+<div style="display: flex; flex-direction: column; gap: 16px">
+<h2 style="margin: 0; font-family: 'Gloock', serif; font-weight: 400; font-size: clamp(34px, 4.4vw, 58px); line-height: 1">¿Cuánto cuesta tu proyecto?</h2>
+<label style="display: flex; flex-direction: column; gap: 6px; font-weight: 700">Metros cuadrados<input type="number" inputmode="numeric" min="8" max="400" aria-label="Metros cuadrados" placeholder="78" onInput="{{onM2}}" style="min-height: 52px; padding: 0 14px; border: 1px solid #cbbfae; border-radius: 10px; background: #efe9e1; color: #2b2723; font: inherit; font-size: 18px"></label>
+<div role="radiogroup" aria-label="Servicio" style="display: flex; flex-direction: column; gap: 8px"><sc-for list="{{servicios}}" as="o" hint-placeholder-count="3"><button type="button" role="radio" aria-checked="{{o.on}}" onClick="{{o.pick}}" style="{{o.style}}"><span style="font-weight: 700">{{o.l}}</span><span style="font-size: 14px; opacity: 0.75">{{o.d}}</span></button></sc-for></div>
+</div>
+<div style="background: #e2d8ca; border-radius: 12px; padding: clamp(24px, 4vw, 44px); display: flex; flex-direction: column; gap: 10px">
+<p style="margin: 0; opacity: 0.75">Inversión aproximada para {{m2txt}}</p>
+<p style="margin: 0; font-family: 'Gloock', serif; font-size: clamp(34px, 4.6vw, 56px); line-height: 1">{{rango}}</p>
+<p style="margin: 0; font-size: 15px; opacity: 0.8">Es un rango de referencia; el valor final sale después de la visita. {{cf_visitas}}.</p>
+<a href="#" onClick="{{verMensaje}}" data-msg="{{calcMsg}}" style="margin-top: 8px; min-height: 52px; border-radius: 999px; background: #2b2723; color: #efe9e1; font-weight: 800; text-decoration: none; display: flex; align-items: center; justify-content: center">Quiero esta cotización</a>
+</div>
+</div>
+</section>
+<section style="background: #2b2723; color: #efe9e1" id="visita" data-menu="Solicita una visita"><div style="max-width: 1200px; margin: 0 auto; padding: 80px 32px; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 320px), 1fr)); gap: 28px; align-items: end">
+<h2 style="margin: 0; font-family: 'Gloock', serif; font-weight: 400; font-size: clamp(32px, 4vw, 52px)">Solicita una visita</h2>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(160px, 1fr)); gap: 12px">
+<label style="display: flex; flex-direction: column; gap: 6px; font-size: 14px; font-weight: 700">Espacio<select style="min-height: 48px; padding: 0 12px; border: 1px solid #6b625a; background: transparent; color: inherit; font: inherit"><option>Apartamento</option><option>Casa</option><option>Local comercial</option><option>Asesoría virtual</option></select></label>
+<label style="display: flex; flex-direction: column; gap: 6px; font-size: 14px; font-weight: 700">Fecha<input type="date" style="min-height: 48px; padding: 0 12px; border: 1px solid #6b625a; background: transparent; color: inherit; font: inherit; color-scheme: dark"></label>
+<a href="#" onClick="{{verMensaje}}" data-msg="[DEMO] Hola Daniela, quiero agendar una visita." data-form="1" style="grid-column: 1 / -1; min-height: 52px; background: #efe9e1; color: #2b2723; font-weight: 800; text-decoration: none; display: flex; align-items: center; justify-content: center">Solicitar visita</a>
+</div>
+</div></section>
+</sc-if>
+<sc-if value="{{hasRedes}}" hint-placeholder-val="{{ false }}">
+<section style="background: #8a6a4f; color: #fff; padding: 96px 0">
+<div style="max-width: 1200px; margin: 0 auto; padding: 0 32px; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 12px 40px"><h2 style="margin: 0; font-family: 'Gloock', serif; font-size: clamp(34px, 4.2vw, 56px); line-height: 1.02">Y para las redes de Daniela</h2><p style="margin: 0; opacity: 0.78; max-width: 38ch">Plantillas con tu marca para publicar cada semana sin empezar de cero.</p></div>
+<div class="chips" style="max-width: 1200px; margin: 32px auto 0; padding: 0 32px; gap: 16px; scroll-snap-type: x mandatory"><div style="flex: 0 0 min(300px, 78vw); aspect-ratio: 4 / 5; scroll-snap-align: start; border-radius: 12px; background: #efe9e1; color: #2b2723; padding: 24px; box-sizing: border-box; display: flex; flex-direction: column; justify-content: flex-end; gap: 10px"><p style="margin:0;font-weight:700;color:#8a6a4f">Antes y después</p><p style="margin:0;font-family:'Gloock', serif;font-size:34px;line-height:1.05">Cocina en Lagos</p></div><div style="flex: 0 0 min(300px, 78vw); aspect-ratio: 4 / 5; scroll-snap-align: start; border-radius: 12px; background: #2b2723; color: #efe9e1; padding: 24px; box-sizing: border-box; display: flex; flex-direction: column; justify-content: space-between; gap: 10px"><p style="margin:0;font-weight:700">Consejo</p><p style="margin:0;font-family:'Gloock', serif;font-size:34px;line-height:1.05">3 colores que agrandan un espacio pequeño</p></div><div style="flex: 0 0 min(300px, 78vw); aspect-ratio: 4 / 5; scroll-snap-align: start; border-radius: 12px; background: #e2d8ca; color: #2b2723; padding: 24px; box-sizing: border-box; display: flex; flex-direction: column; justify-content: flex-start; gap: 10px"><p style="margin:0;font-family:'Gloock', serif;font-size:30px;line-height:1.05">¿Remodelas en 2027?</p><p style="margin:0">Agenda tu visita con tiempo.</p></div></div>
+</section>
+</sc-if>
+<section id="redes" data-menu="Redes" aria-label="Redes sociales de Daniela Rojas" style="scroll-margin-top: 16px; padding: 40px 32px 48px; display: flex; flex-direction: column; align-items: center; gap: 14px; text-align: center">
+<p style="margin: 0; font-weight: 700">Síguenos · @danielarojas.interiores</p>
+<div style="display: flex; flex-wrap: wrap; justify-content: center; gap: 10px"><a href="#" onClick="{{verRed}}" data-red="Instagram" aria-label="Instagram de Daniela Rojas" style="display: inline-flex; align-items: center; gap: 8px; min-height: 46px; padding: 0 16px; border-radius: 999px; box-shadow: inset 0 0 0 1.5px currentColor; color: inherit; text-decoration: none; font-weight: 700; font-size: 15px"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1.1" fill="currentColor" stroke="none"/></svg><span>Instagram</span></a><a href="#" onClick="{{verRed}}" data-red="TikTok" aria-label="TikTok de Daniela Rojas" style="display: inline-flex; align-items: center; gap: 8px; min-height: 46px; padding: 0 16px; border-radius: 999px; box-shadow: inset 0 0 0 1.5px currentColor; color: inherit; text-decoration: none; font-weight: 700; font-size: 15px"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3v11.5a3.5 3.5 0 1 1-3.5-3.5"/><path d="M14 3c.6 2.6 2.4 4.3 5 4.6"/></svg><span>TikTok</span></a><a href="#" onClick="{{verRed}}" data-red="Facebook" aria-label="Facebook de Daniela Rojas" style="display: inline-flex; align-items: center; gap: 8px; min-height: 46px; padding: 0 16px; border-radius: 999px; box-shadow: inset 0 0 0 1.5px currentColor; color: inherit; text-decoration: none; font-weight: 700; font-size: 15px"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M14.5 8H17V4.5h-2.5A3.5 3.5 0 0 0 11 8v2.5H8.5V14H11v6.5h3.5V14H17l.5-3.5h-3V8.6c0-.3.3-.6.5-.6Z"/></svg><span>Facebook</span></a><a href="#" onClick="{{verMensaje}}" data-msg="[DEMO] Hola Daniela Rojas, los encontré en su página y quiero más información." aria-label="WhatsApp de Daniela Rojas" style="display: inline-flex; align-items: center; gap: 8px; min-height: 46px; padding: 0 16px; border-radius: 999px; box-shadow: inset 0 0 0 1.5px currentColor; color: inherit; text-decoration: none; font-weight: 700; font-size: 15px"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.5 11.6a8.4 8.4 0 0 1-12.4 7.4L3.5 20.5l1.6-4.4A8.4 8.4 0 1 1 20.5 11.6Z"/><path d="M9 8.5c0 3.4 2.6 6.5 6.5 6.6l.9-1.6-2-1-1 .9c-1-.4-2-1.4-2.4-2.4l.9-1-1-2-1.9.5"/></svg><span>WhatsApp</span></a></div>
+</section>
+</sc-if>
+</div>
+<style>
+.nv-bar{display:none}.nv-fab{display:none}
+@media (max-width:760px){.nv-bar{display:flex}.nv-pad{height:calc(84px + env(safe-area-inset-bottom,0px))}[role=status]{bottom:calc(96px + env(safe-area-inset-bottom,0px)) !important}}
+@media (min-width:761px){.nv-pad{display:none}.nv-fab{display:inline-flex}}
+.nv-bar button,.nv-fab{-webkit-tap-highlight-color:transparent;touch-action:manipulation;user-select:none;-webkit-user-select:none;transition:transform 120ms cubic-bezier(0.23,1,0.32,1)}
+.nv-bar button:active,.nv-fab:active{transform:scale(0.96)}
+@keyframes nvsube{from{transform:translateY(100%)}}@keyframes nvfade{from{opacity:0}}
+.nv-hoja{animation:nvsube 260ms cubic-bezier(0.32,0.72,0,1) both}.nv-velo{animation:nvfade 200ms ease-out both}
+@media (prefers-reduced-motion:reduce){.nv-hoja,.nv-velo{animation:nvfade 160ms ease both}}
+</style><sc-if value="{{isWeb}}" hint-placeholder-val="{{ true }}"><div class="nv-pad" aria-hidden="true"></div>
+<nav class="nv-bar" aria-label="Navegación rápida" style="font-family: 'Manrope', system-ui, sans-serif; position: fixed; z-index: 40; left: 12px; right: 12px; bottom: calc(12px + env(safe-area-inset-bottom, 0px)); padding: 6px; gap: 6px; border-radius: 999px; background: #2b2723; color: #efe9e1; box-shadow: 0 14px 34px rgba(0,0,0,0.28)">
+<button type="button" onClick="{{abrirMenu}}" aria-haspopup="dialog" aria-expanded="{{menuOpen}}" style="flex: 1; min-height: 52px; border: 0; border-radius: 999px; font: inherit; font-weight: 800; font-size: 16px; display: inline-flex; align-items: center; justify-content: center; gap: 8px; cursor: pointer; background: transparent; color: #efe9e1"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h10"/></svg><span>Menú</span></button><button type="button" onClick="{{verMensaje}}" data-msg="[DEMO] Hola Daniela, quiero información para mi proyecto." style="flex: 1; min-height: 52px; border: 0; border-radius: 999px; font: inherit; font-weight: 800; font-size: 16px; display: inline-flex; align-items: center; justify-content: center; gap: 8px; cursor: pointer; flex: 1.4; background: #8a6a4f; color: #fff">Escribir</button>
+</nav></sc-if>
+<sc-if value="{{menuOpen}}" hint-placeholder-val="{{ false }}"><div class="nv-velo" onClick="{{cerrarMenu}}" style="position: fixed; inset: 0; z-index: 55; background: rgba(0,0,0,0.45)"></div>
+<div class="nv-hoja" role="dialog" aria-modal="true" aria-label="Menú" style="font-family: 'Manrope', system-ui, sans-serif; position: fixed; z-index: 56; left: 0; right: 0; bottom: 0; max-height: 80dvh; overflow-y: auto; overscroll-behavior: contain; padding: 10px 20px calc(24px + env(safe-area-inset-bottom, 0px)); border-radius: 24px 24px 0 0; background: #2b2723; color: #efe9e1">
+<div aria-hidden="true" style="width: 40px; height: 5px; border-radius: 999px; margin: 0 auto 10px; background: currentColor; opacity: 0.25"></div>
+<div style="display: flex; align-items: center; justify-content: space-between; margin-bottom: 6px"><p style="margin: 0; font-weight: 800; font-size: 20px">Ir a</p><button type="button" onClick="{{cerrarMenu}}" aria-label="Cerrar menú" style="width: 44px; height: 44px; border: 0; border-radius: 50%; background: rgba(127,127,127,0.18); color: inherit; font-size: 20px; cursor: pointer">×</button></div>
+<sc-for list="{{menuItems}}" as="m" hint-placeholder-count="5"><a href="#" onClick="{{irA}}" data-ir="{{m.id}}" style="display: flex; align-items: center; justify-content: space-between; min-height: 56px; border-bottom: 1px solid rgba(127,127,127,0.22); color: inherit; text-decoration: none; font-weight: 700; font-size: 18px">{{m.l}}<span aria-hidden="true" style="opacity: 0.5">→</span></a></sc-for>
+</div></sc-if>
+<style>.pn-sheet{animation:pnin 280ms cubic-bezier(0.32,0.72,0,1) both}@keyframes pnin{from{opacity:0;transform:translateY(24px)}}@media (prefers-reduced-motion:reduce){.pn-sheet{animation:none}}</style>
+<sc-if value="{{panelOpen}}" hint-placeholder-val="{{ false }}"><div class="pn-sheet" role="dialog" aria-modal="true" aria-label="Panel de Daniela Rojas" style="position: fixed; inset: 0; z-index: 80; overflow-y: auto; overscroll-behavior: contain; background: #f3f3f1; color: #1b1b1f; font-family: 'Manrope', system-ui, sans-serif; font-size: 16px; line-height: 1.45">
+<header style="position: sticky; top: 0; z-index: 2; background: rgba(243,243,241,0.86); backdrop-filter: blur(14px); -webkit-backdrop-filter: blur(14px); border-bottom: 1px solid #e3e3e6">
+<div style="max-width: 1080px; margin: 0 auto; padding: 12px 16px; display: flex; align-items: center; gap: 12px">
+<span aria-hidden="true" style="flex: none; width: 40px; height: 40px; border-radius: 12px; display: grid; place-items: center; background: #8a6a4f; color: #fff; font-weight: 800">DR</span>
+<div style="min-width: 0; margin-right: auto"><p style="margin: 0; font-weight: 800; line-height: 1.2">Daniela Rojas</p><p style="margin: 0; font-size: 13px; color: #6b6b73">Panel · vista previa</p></div>
+<button type="button" onClick="{{cerrarPanel}}" style="flex: none; min-height: 44px; padding: 0 16px; border: 0; border-radius: 999px; background: #1b1b1f; color: #fff; font: inherit; font-weight: 800; cursor: pointer">Ver página</button>
+</div>
+<div style="max-width: 1080px; margin: 0 auto; padding: 0 16px 10px"><div role="tablist" aria-label="Secciones del panel" class="chips" style="display: flex; gap: 4px; padding: 4px; border-radius: 999px; background: #e6e6e9; width: max-content; max-width: 100%; overflow-x: auto"><sc-for list="{{ptabs}}" as="t" hint-placeholder-count="3"><button type="button" role="tab" aria-selected="{{t.on}}" onClick="{{t.pick}}" style="{{t.style}}">{{t.l}}</button></sc-for></div></div>
+</header>
+<main style="max-width: 1080px; margin: 0 auto; padding: 18px 16px 40px; display: flex; flex-direction: column; gap: 16px">
+<sc-if value="{{tabPedidos}}" hint-placeholder-val="{{ true }}">
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(140px, 1fr)); gap: 12px"><sc-for list="{{stats}}" as="k" hint-placeholder-count="4"><div style="background: #fff; border-radius: 18px; padding: clamp(16px, 3vw, 24px); box-shadow: 0 1px 2px rgba(0,0,0,0.06)"><p style="margin: 0; font-size: 34px; font-weight: 800; letter-spacing: -0.02em; font-variant-numeric: tabular-nums">{{k.n}}</p><p style="margin: 0; color: #6b6b73; font-size: 14px">{{k.l}}</p></div></sc-for></div>
+<p style="margin: 6px 0 0; color: #6b6b73; font-size: 14px">Los cambios que hagas aquí se ven de inmediato en la página. Lo que armen los clientes en la página llega aquí. Prueba: cierra el panel, haz un pedido o una reserva y vuelve.</p>
+<sc-for list="{{bandeja}}" as="m" hint-placeholder-count="2"><article style="background: #fff; border-radius: 18px; padding: clamp(16px, 3vw, 24px); box-shadow: 0 1px 2px rgba(0,0,0,0.06); display: flex; flex-direction: column; gap: 10px">
+<div style="display: flex; align-items: center; justify-content: space-between; gap: 10px"><span style="{{m.estStyle}}">{{m.est}}</span><span style="color: #6b6b73; font-size: 14px">{{m.h}}</span></div>
+<p style="margin: 0; white-space: pre-wrap; overflow-wrap: anywhere">{{m.t}}</p>
+<button type="button" onClick="{{m.marcar}}" style="align-self: flex-start; min-height: 44px; padding: 0 16px; border: 1px solid #d6d6dc; border-radius: 999px; background: #fff; color: #1b1b1f; font: inherit; font-weight: 700; cursor: pointer">{{m.btn}}</button>
+</article></sc-for>
+</sc-if>
+<sc-if value="{{tabProductos}}" hint-placeholder-val="{{ false }}"><section style="background: #fff; border-radius: 18px; padding: clamp(16px, 3vw, 24px); box-shadow: 0 1px 2px rgba(0,0,0,0.06)">
+<h2 style="margin: 0 0 4px; font-size: 20px">Productos</h2><p style="margin: 0 0 6px; color: #6b6b73; font-size: 14px">Cambia el precio, marca lo que se acabó o escóndelo de la página.</p>
+<sc-for list="{{prodsAdm}}" as="p" hint-placeholder-count="4"><div style="{{p.fila}}">
+<img src="{{p.img}}" alt="" style="grid-row: span 2; width: 56px; height: 56px; border-radius: 12px; object-fit: cover; background: {{p.bg}}">
+<p style="margin: 0; font-weight: 800; overflow-wrap: anywhere">{{p.nombre}}</p>
+<div style="display: flex; flex-wrap: wrap; align-items: center; gap: 10px 18px">
+<label style="display: inline-flex; align-items: center; gap: 8px; font-size: 14px; color: #6b6b73">Precio<input type="number" inputmode="numeric" min="0" step="500" value="{{p.precio}}" aria-label="Precio de {{p.nombre}}" onInput="{{p.onPrecio}}" style="width: 120px; min-height: 44px; padding: 0 10px; border: 1px solid #d6d6dc; border-radius: 10px; font: inherit; font-size: 16px; color: #1b1b1f"></label>
+<span style="display: inline-flex; align-items: center; gap: 8px; font-size: 14px">Agotado<button type="button" role="switch" aria-checked="{{p.ag}}" aria-label="Agotado: {{p.nombre}}" onClick="{{p.toggleAg}}" style="{{p.swAg}}"><span style="{{p.kAg}}"></span></button></span>
+<span style="display: inline-flex; align-items: center; gap: 8px; font-size: 14px">Visible<button type="button" role="switch" aria-checked="{{p.vis}}" aria-label="Visible: {{p.nombre}}" onClick="{{p.toggleVis}}" style="{{p.swVis}}"><span style="{{p.kVis}}"></span></button></span>
+</div></div></sc-for>
+</section></sc-if>
+<sc-if value="{{tabPagina}}" hint-placeholder-val="{{ false }}"><section style="background: #fff; border-radius: 18px; padding: clamp(16px, 3vw, 24px); box-shadow: 0 1px 2px rgba(0,0,0,0.06); display: flex; flex-direction: column; gap: 14px">
+<h2 style="margin: 0; font-size: 20px">Aviso en la página</h2>
+<label style="display: flex; flex-direction: column; gap: 6px; font-weight: 700">Se muestra arriba, en una franja de color<textarea rows="2" placeholder="Ej.: Hoy cerramos a las 6 p. m. · Envío gratis en Cabecera" onInput="{{onAvisoNeg}}" style="width: 100%; box-sizing: border-box; min-height: 48px; padding: 0 14px; border: 1px solid #d6d6dc; border-radius: 12px; background: #fff; color: #1b1b1f; font: inherit; font-size: 16px; min-height: 76px; padding: 12px 14px; resize: vertical">{{avisoNeg}}</textarea></label>
+<sc-if value="{{hayCampos}}" hint-placeholder-val="{{ true }}"><h2 style="margin: 8px 0 0; font-size: 20px">Datos del día</h2>
+<sc-for list="{{campos}}" as="c" hint-placeholder-count="2"><label style="display: flex; flex-direction: column; gap: 6px; font-weight: 700">{{c.l}}<input type="{{c.t}}" value="{{c.v}}" onInput="{{c.on}}" style="width: 100%; box-sizing: border-box; min-height: 48px; padding: 0 14px; border: 1px solid #d6d6dc; border-radius: 12px; background: #fff; color: #1b1b1f; font: inherit; font-size: 16px"></label></sc-for></sc-if>
+</section></sc-if>
+<p style="margin: 0; color: #6b6b73; font-size: 14px">En la página real, el panel pide usuario y contraseña y los cambios quedan guardados para todos los visitantes.</p>
+</main>
+</div></sc-if>
+<style>
+.lg-splash{animation:lgout 460ms cubic-bezier(0.23,1,0.32,1) 1450ms forwards;cursor:pointer}
+.lg-splash svg{width:min(78vw,420px);height:auto;overflow:visible}
+.lg-splash *{transform-box:fill-box;transform-origin:center}
+@keyframes lgout{to{opacity:0;visibility:hidden}}
+@keyframes lgdraw{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}
+@keyframes lgup{from{opacity:0;transform:translateY(16px)}}
+@keyframes lgfade{from{opacity:0}}
+@keyframes lgpop{0%{opacity:0;transform:scale(0.55)}70%{opacity:1;transform:scale(1.06)}100%{transform:scale(1)}}
+@keyframes lgdrop{0%{opacity:0;transform:translateY(-70px)}60%{opacity:1;transform:translateY(6px)}80%{transform:translateY(-3px)}100%{transform:translateY(0)}}
+@keyframes lgleft{from{opacity:0;transform:translateX(-36px)}}
+@keyframes lgright{from{opacity:0;transform:translateX(36px)}}
+@keyframes lgspin{from{opacity:0;transform:rotate(-120deg) scale(0.6)}}
+@keyframes lgflick{0%,100%{transform:scaleY(1) skewX(0)}30%{transform:scaleY(1.08) skewX(-3deg)}60%{transform:scaleY(0.95) skewX(2deg)}}
+@keyframes lgripple{from{opacity:0.9;transform:scale(0.2)}to{opacity:0;transform:scale(1.7)}}
+@keyframes lgwipe{from{clip-path:inset(0 100% 0 0)}to{clip-path:inset(0 0 0 0)}}
+@keyframes lgstamp{0%{opacity:0;transform:scale(1.8) rotate(-8deg)}60%{opacity:1;transform:scale(0.94) rotate(-4deg)}100%{transform:scale(1) rotate(-4deg)}}
+.d{stroke-dasharray:1;stroke-dashoffset:1;animation:lgdraw 900ms cubic-bezier(0.65,0,0.35,1) forwards}
+@media (prefers-reduced-motion:reduce){.lg-splash{animation-delay:700ms}.lg-splash *{animation:none !important;stroke-dashoffset:0 !important;opacity:1}}
+</style><sc-if value="{{intro}}" hint-placeholder-val="{{ false }}"><div class="lg-splash" onClick="{{saltarIntro}}" style="position: fixed; inset: 0; z-index: 95; display: grid; place-items: center; background: #efe9e1; color: #2b2723"><svg viewBox="0 0 320 220" role="img" aria-label="Daniela Rojas interiorismo">
+<path d="M96 24h128v104H96zM96 76h56M188 24v60h36M152 128v-26" fill="none" stroke="#8a6a4f" stroke-width="4" stroke-linejoin="round" pathLength="1" class="d" style="animation-duration: 1100ms"/>
+<path d="M152 102a26 26 0 0 1 26-26" fill="none" stroke="#8a6a4f" stroke-width="2" stroke-dasharray="4 4" style="animation: lgfade 400ms cubic-bezier(0.23,1,0.32,1) 900ms both"/>
+<text x="160" y="176" text-anchor="middle" font-family="Gloock, serif" font-size="38" fill="#2b2723" style="animation: lgup 600ms cubic-bezier(0.23,1,0.32,1) 700ms both">Daniela Rojas</text>
+<text x="160" y="204" text-anchor="middle" font-family="Manrope, sans-serif" font-size="14" letter-spacing="5" fill="#8a6a4f" style="animation: lgfade 500ms cubic-bezier(0.23,1,0.32,1) 950ms both">DISEÑO INTERIOR</text></svg></div></sc-if>
+<sc-if value="{{hayAviso}}" hint-placeholder-val="{{ false }}"><div role="status" style="position: fixed; z-index: 72; left: 50%; bottom: calc(24px + env(safe-area-inset-bottom, 0px)); transform: translateX(-50%); width: max-content; max-width: calc(100% - 32px); padding: 12px 18px; border-radius: 999px; background: #111; color: #fff; font: 600 14px 'Manrope', system-ui, sans-serif; box-shadow: 0 12px 30px rgba(0,0,0,0.35)">{{aviso}}</div></sc-if>
+<sc-if value="{{hayPreview}}" hint-placeholder-val="{{ false }}">
+<div onClick="{{cerrarPreview}}" style="position: fixed; inset: 0; z-index: 70; background: rgba(0,0,0,0.55)"></div>
+<div role="dialog" aria-modal="true" aria-label="Vista previa del mensaje" style="position: fixed; z-index: 71; left: 50%; top: 50%; transform: translate(-50%, -50%); width: min(420px, calc(100% - 32px)); max-height: calc(100% - 48px); overflow-y: auto; border-radius: 22px; background: #efeae2; color: #111; font-family: 'Manrope', system-ui, sans-serif; box-shadow: 0 30px 80px rgba(0,0,0,0.35)">
+<div style="display: flex; align-items: center; gap: 12px; padding: 14px 16px; background: #1f5c4a; color: #fff; border-radius: 22px 22px 0 0">
+<span style="flex: none; width: 38px; height: 38px; border-radius: 50%; background: rgba(255,255,255,0.2); display: grid; place-items: center; font-weight: 800">D</span>
+<div style="flex: 1; min-width: 0"><p style="margin: 0; font-weight: 700">Daniela Rojas</p><p style="margin: 0; font-size: 13px; opacity: 0.85">Así le llega tu mensaje al negocio</p></div>
+<button type="button" onClick="{{cerrarPreview}}" aria-label="Cerrar" style="flex: none; width: 40px; height: 40px; border: 0; border-radius: 999px; background: rgba(255,255,255,0.18); color: #fff; font-size: 20px; cursor: pointer">×</button>
+</div>
+<div style="padding: 18px 16px; display: flex; flex-direction: column; gap: 12px">
+<div style="align-self: flex-end; max-width: 92%; background: #d9fdd3; padding: 12px 14px; border-radius: 14px 4px 14px 14px; font-size: 15px; line-height: 1.45; white-space: pre-wrap; overflow-wrap: anywhere">{{preview}}</div>
+<p style="margin: 0; font-size: 13px; color: #555; text-align: center">En la página del negocio real, este botón abre su WhatsApp con el mensaje ya escrito.</p>
+<a href="../#contacto" style="min-height: 50px; border-radius: 999px; background: #24342C; color: #F4EFE7; font-weight: 800; text-decoration: none; display: flex; align-items: center; justify-content: center">Quiero una página así</a>
+</div>
+</div>
+</sc-if>
+</template>
+<noscript><p style="padding:24px;font-family:system-ui">Activa JavaScript para ver este diseño.</p></noscript>
+<script>window.FOTOS = {"torta de chocolate": "photo-1606890737304-57a1ca8a5b62", "torta de zanahoria": "photo-1602095459485-3dc39c9b79f2", "torta de fresas": "photo-1602663491496-73f07481dbea", "torta red velvet": "photo-1779885580435-949062b1abb3", "cheesecake": "photo-1695088957420-c3b97d1f1138", "flan": "photo-1702728109878-c61a98d80491", "vasitos de postre": "photo-1567691334394-c0d00a7716db", "cupcakes": "photo-1614707267537-b85aaf00c4b7", "cupcakes de vainilla": "photo-1519869325930-281384150729", "galletas": "photo-1634188023615-7e08901193b6", "torta de pisos": "photo-1771305145464-01a595836294", "mesa de postres": "photo-1508349307373-ab2edc239589", "repostero decorando una torta": 8477963, "vestido de lino": "photo-1747396206869-75ea57b325ce", "vestido beige": "photo-1762395500128-2af29da28c3c", "vestido largo": "photo-1688597168941-cc8ec4839069", "blusa blanca": "photo-1713881676551-b16f22ce4719", "camisas de lino": "photo-1713881587420-113c1c43e28a", "pantalón blanco": "photo-1779400203775-3baef1c33090", "falda gris": "photo-1626325138381-c6b2309e3da4", "conjunto": "photo-1690085028725-481caf2f27db", "sacos tejidos": "photo-1759873821397-433b7ea0eb7c", "perchero con prendas de lino": "photo-1769107805465-bfd41863f1a0", "prendas dobladas con cabuya": 6461512, "labiales": "photo-1773372238338-f26460145162", "labial rojo": "photo-1626895872564-b691b6877b83", "muestras de labial": "photo-1702306757444-82fd5cc0d934", "paleta de sombras": "photo-1547934659-7fa699ef3ce0", "pestañina": "photo-1631214540553-ff044a3ff1d4", "base líquida": "photo-1557205465-f3762edea6d3", "rubor": "photo-1560130055-e3306e04884b", "sérum": "photo-1713768704571-6aeb0d0e5105", "kit de maquillaje": 7290611, "brochas": "photo-1757990939518-61d786ea1684", "maquillaje y brochas": 7290711, "bandeja de sushi": "photo-1553621042-f6e147245754", "combo familiar": "photo-1636425730695-febe95eda12e", "roll acevichado": "photo-1579871494447-9811cf80d66c", "roll flameado": "photo-1562158074-d49fbeffcc91", "roll flameado en primer plano": 3338501, "roll vegetariano": "photo-1562158074-1602c2f19a08", "nigiri": "photo-1562707786-7d2b807961c4", "frasco de sérum sobre piedra": "photo-1713768704571-6aeb0d0e5105", "aceite": "photo-1669281393011-c335050cf0e9", "bálsamo": "photo-1549153052-247abe00d6d9", "gel limpiador": "photo-1745141063798-7fa04698ea80", "kimono de lino": "photo-1764298493197-a1c1cce57800", "short de lino": "photo-1728817935296-daaa4d05a194", "top de tiras": "photo-1774005906344-57048d3f5856", "pantalón palazzo": "photo-1580651214613-f4692d6d138f", "vestido midi verde": "photo-1784385412837-21833a169aff", "bolso de paja": "photo-1524679813234-66a389fe1a42", "sombrero de paja": "photo-1728920585150-4a56461e7eec", "sandalias de cuero": "photo-1585120824848-8a5cd41493d2", "banner lino playa": "photo-1577900232413-d4009bb81e73", "banner taller costura": "photo-1606501126768-b78d4569d3f9", "hoodie": "photo-1578768079052-aa76e52ff62e", "modelo con hoodie lima": "photo-1618924250113-e162305ac8cd", "camiseta estampada": "photo-1678872844677-d650b788709b", "camiseta negra": "photo-1583743814966-8936f5b7be1a", "gorra": "photo-1777455163870-a846a5ca98af", "pantalón cargo": "photo-1766575696324-5b65330f23c2", "bolso tote": "photo-1544816155-12df9643f363", "chaqueta de jean": "photo-1611312449408-fcece27cdbb7", "jogger negro": "photo-1789110519894-e56e4db1f0c1", "tenis blancos": "photo-1695073621086-aa692bc32a3d", "medias": "photo-1631024724206-6ccc65ab31bd", "riñonera": "photo-1620786514684-ff35b5aae55e", "chaqueta varsity": "photo-1663374723561-885d23959717", "banner calle grafiti": "photo-1473225071450-1f1462d5aa92", "banner skate": "photo-1763044937746-489a96193362", "corrector": "photo-1599733589046-10c005739ef9", "polvo compacto": "photo-1737014892220-4123c7e020a1", "iluminador": "photo-1580694500583-21a6189e6b56", "delineador": "photo-1595550912256-b24059bb08e8", "gloss": "photo-1758605456769-7f3d0939f623", "banner maquillaje": "photo-1761864293811-d6e937225df4", "banner rostro": "photo-1596205521983-9c372fb3d4f1", "sérum vitamina c": "photo-1638609269435-1b4421f8585c", "crema": "photo-1631438420064-8f1b2b52b2e6", "protector solar": "photo-1657023828553-18c23601c4d7", "tónico": "photo-1576426863848-c21f53c60b19", "contorno de ojos": "photo-1608068811588-3a67006b7489", "mascarilla": "photo-1596755389378-c31d21fd1273", "agua micelar": "photo-1656147961287-3f91d30e086e", "banner skincare": "photo-1616750819456-5cdee9b85d22", "macarons": "photo-1558326567-98ae2405596b", "choux": "photo-1703529021659-d4d45c62f483", "tartaleta": "photo-1778448699282-ec9834cb5812", "tarta de limón": "photo-1630151317982-42427bad4303", "pavlova": "photo-1761637604365-d57cb1ab6f67", "mousse": "photo-1673551494277-92204546b504", "caja de regalo": "photo-1622071726728-c32575ae96a3", "carne oreada": "photo-1678684279246-96e6afb970f2", "cabrito": "photo-1625631980644-062c9a959279", "mute": "photo-1783153978844-3d4dbbc06f94", "empanadas": "photo-1624128082323-beb6b8b508db", "arepa": "photo-1619683909216-820c3bc64b67", "guarapo": "photo-1534353473418-4cfa6c56fd38", "cortado": "photo-1534687941688-651ccaafbff8", "bocadillo": "photo-1693399991519-bef70bed19a2", "mesa con carne oreada, arepa y guarapo": "photo-1760322328049-91bb196d41d9", "gyozas": "photo-1738681336104-608b4e7dc3b0", "limonada": "photo-1507281549113-040fcfef650e", "pareja caminando al atardecer en barichara": "photo-1641938567172-7cc5f67e5d2a", "pareja con el cañón de fondo": "photo-1683937957396-0b07e7547b0f", "pareja en calle empedrada": "photo-1758883425030-816d6fa19641", "anillos sobre piedra": "photo-1622398925373-3f91b1e275f5", "evento corporativo": "photo-1768508947825-0a63f7c46a2b", "familia en el parque": "photo-1663579169532-60a3d830464a", "platos desde arriba": "photo-1547573854-74d2a71d0826", "retrato con luz de ventana": "photo-1621444243620-8d254adbfd40", "salón con luces": "photo-1723832348105-2e69f948135a", "sala antes": "photo-1630699375895-fe5996d163ee", "sala luminosa": "photo-1632829882891-5047ccc421bc", "cocina": "photo-1484154218962-a197022b5858", "habitación": "photo-1774311237295-a65a4c1ff38a", "barra de café": "photo-1567880905822-56f8e06fe630", "terraza": "photo-1658288435034-dadaad151fcd", "arepas rellenas": "photo-1776730240636-97103991cec4", "changua": "photo-1574885198468-488944bf9b89", "pandebono": "photo-1559141680-d0bd7bc5af84", "postre de natas": "photo-1622814651041-b9a3c54d60ab", "vestido negro de lino": "photo-1585487000376-31e93cfda351", "camisa azul de lino": "photo-1713881842156-3d9ef36418cc", "camiseta blanca oversize": "photo-1627225924765-552d49cf47ad", "sudadera gris": "photo-1554568218-ffd1e72a2151", "banner sushi": "photo-1502364271109-0a9a75a2a9df", "banner postres": "photo-1534432182912-63863115e106", "éclair": "photo-1774119649906-c82806125e23", "ramen": "photo-1612927601601-6638404737ce", "jugo de mora": "photo-1766232584434-caccfb0fcf14", "hormigas culonas": "photo-1674669520816-c3c5615dfe51", "fade": "photo-1593702275687-f8b402bf1fb5", "barberia": "photo-1759134198561-e2041049419c", "banner merengue": "photo-1774988949080-7b3b494a7348", "banner fogon": "photo-1547573854-74d2a71d0826"};</script>
+<script src="../dc-lite.js"></script>
+<script>
+
+class Component extends DCLogic {
+  constructor(props) { super(props); this.state = { plan: 'integral', items: {}, count: 0, cartOpen: false, preview: '' }; }
+  cart(all, titulo) {
+    const s = this.state;
+    const fmt = (n) => '$' + n.toLocaleString('es-CO');
+    this.f = this.f || { nombre: '', celular: '', modo: 'Domicilio', direccion: '', barrio: '', pago: 'Nequi', entrega: '', notas: '' };
+    const items = s.items || {};
+    const lines = all.filter((p) => items[p.id]).map((p) => ({ ...p, qty: items[p.id], sub: p.precio * items[p.id] }));
+    const total = lines.reduce((a, l) => a + l.sub, 0);
+    const set = (id, d) => { const it = { ...items }; it[id] = Math.max(0, (it[id] || 0) + d); if (!it[id]) delete it[id]; this.setState({ items: it, count: Object.values(it).reduce((a, b) => a + b, 0) }); };
+    const f = this.f;
+    const msg = () => {
+      const out = ['[DEMO] ' + titulo, ''];
+      lines.forEach((l) => out.push('• ' + l.qty + ' × ' + l.nombre + ' — ' + fmt(l.sub)));
+      out.push('', 'Total: ' + fmt(total), '');
+      out.push('Nombre: ' + f.nombre.trim());
+      if (f.celular.trim()) out.push('Celular: ' + f.celular.trim());
+      out.push(f.modo === 'Domicilio' ? 'Entrega: domicilio a ' + f.direccion.trim() + (f.barrio.trim() ? ', ' + f.barrio.trim() : '') : 'Entrega: recoge en el local');
+      out.push('Pago: ' + f.pago);
+      if (f.entrega) out.push('Fecha y hora: ' + f.entrega.replace('T', ' '));
+      if (f.notas.trim()) out.push('Notas: ' + f.notas.trim());
+      return out.join('\n');
+    };
+    const campo = (k) => (e) => { this.f[k] = e && e.target ? e.target.value : ''; };
+    return {
+      cartOpen: !!s.cartOpen, toggleCart: () => this.setState({ cartOpen: !s.cartOpen, cartError: '' }), cerrarCart: () => this.setState({ cartOpen: false }),
+      cartLines: lines.map((l) => ({ nombre: l.nombre, qty: String(l.qty), sub: fmt(l.sub), mas: () => set(l.id, 1), menos: () => set(l.id, -1), aria: 'Quitar uno de ' + l.nombre, ariaMas: 'Agregar uno de ' + l.nombre })),
+      cartVacio: lines.length === 0, cartLleno: lines.length > 0, cartTotal: fmt(total),
+      cartError: s.cartError || '', hayCartError: !!s.cartError,
+      onNombre: campo('nombre'), onCelular: campo('celular'), onDireccion: campo('direccion'), onBarrio: campo('barrio'), onEntrega: campo('entrega'), onNotas: campo('notas'),
+      onModo: campo('modo'), onPago: campo('pago'),
+      enviar: (e) => {
+        if (e && e.preventDefault) e.preventDefault();
+        if (!f.nombre.trim()) { this.setState({ cartError: 'Escribe tu nombre para armar el pedido.' }); return; }
+        if (f.modo === 'Domicilio' && !f.direccion.trim()) { this.setState({ cartError: 'Para domicilio necesitamos la dirección.' }); return; }
+        this.setState({ preview: msg(), cartOpen: false, cartError: '' });
+      }
+    };
+  }
+  renderVals() {
+    const s = this.state;
+    if (!this.__intro) this.__intro = setTimeout(() => this.setState({ introDone: true }), 1950);
+    const fmt = (n) => '$' + n.toLocaleString('es-CO');
+    const RAW = [];
+    const ADM = s.adm || {};
+    const all = RAW.filter((p) => !(ADM[p.id] || {}).oculto).map((p) => { const o = ADM[p.id] || {}; return { ...p, precio: o.precio != null ? o.precio : p.precio, agotado: !!o.agotado, nombre: o.agotado ? p.nombre + ' · agotado' : p.nombre }; });
+    const NOTES = {"esencia": "Esencia · sin página web: Instagram, WhatsApp Business y página de enlaces, ordenados.", "presencia": "Presencia · una página con lo más pedido y pedido directo por WhatsApp.", "impulso": "Impulso · la página de Presencia, Google Maps, redes ordenadas y plantillas de contenido.", "integral": "Integral · todo Impulso más el portafolio completo, el caso de cada proyecto y la solicitud de visita."};
+    const isIntegral = s.plan === 'integral';
+    const simple = s.plan === 'presencia' || s.plan === 'impulso';
+    const dark = (on) => `flex: none; min-height: 44px; padding: 8px 16px; border: 0; border-radius: 999px; font: inherit; font-size: 15px; cursor: pointer; white-space: nowrap; background: ${on ? '#fff' : 'rgba(255,255,255,0.12)'}; color: ${on ? '#121212' : '#fff'}; font-weight: ${on ? 700 : 500}`;
+    const addItem = (id) => { if ((ADM[id] || {}).agotado) { this.setState({ aviso: 'Ese producto está agotado por hoy.' }); clearTimeout(this.__t); this.__t = setTimeout(() => this.setState({ aviso: '' }), 2600); return; } const it = { ...(s.items || {}) }; it[id] = (it[id] || 0) + 1; this.setState({ items: it, count: Object.values(it).reduce((a, b) => a + b, 0) }); };
+    const addCustom = (id, nombre, precio) => { const it = { ...(s.items || {}) }; it[id] = (it[id] || 0) + 1; this.setState({ custom: { ...(s.custom || {}), [id]: { id, nombre, precio } }, items: it, count: Object.values(it).reduce((a, b) => a + b, 0) }); };
+    const allC = all.concat(Object.values(s.custom || {}));
+    const enCarrito = (id) => !!(s.items && s.items[id]);
+    const ADMC = [{"k": "visitas", "l": "Visitas disponibles", "v": "Visitas técnicas: martes y jueves", "t": "text"}];
+    const CFG = s.cfg || {};
+    const cf = {}; ADMC.forEach((c) => { cf['cf_' + c.k] = CFG[c.k] != null ? CFG[c.k] : c.v; });
+    if (s.preview && s.preview !== this.__lp) { this.__lp = s.preview; (this.__bandeja = this.__bandeja || []).unshift({ t: s.preview.replace(/^\[DEMO\]\s*/, ''), h: new Date().toLocaleTimeString('es-CO', { hour: 'numeric', minute: '2-digit' }) }); }
+    const SEEDS = [{ t: "Hola Daniela, quiero una visita para remodelar la cocina de mi apartamento (12 m²).".replace('{a}', (RAW[0] || {}).nombre || '').replace('{b}', (RAW[1] || {}).nombre || ''), h: '9:12 a. m.', ej: true }];
+    const BANDEJA = (this.__bandeja || []).concat(SEEDS);
+    const ATD = s.atendidos || {};
+    const TAB = s.ptab || 'pedidos';
+    const chipT = (on) => 'min-height: 44px; padding: 0 18px; border: 0; border-radius: 999px; font: inherit; font-weight: 700; cursor: pointer; white-space: nowrap; background: ' + (on ? '#1b1b1f' : 'transparent') + '; color: ' + (on ? '#fff' : '#1b1b1f');
+    const sw = (on) => 'position: relative; flex: none; width: 52px; height: 32px; border: 0; border-radius: 999px; cursor: pointer; transition: background-color 160ms ease; background: ' + (on ? '#1f9d55' : '#c9c9cf');
+    const knob = (on) => 'position: absolute; top: 4px; left: 4px; width: 24px; height: 24px; border-radius: 50%; background: #fff; box-shadow: 0 1px 3px rgba(0,0,0,.3); transition: transform 200ms cubic-bezier(0.23,1,0.32,1); transform: translateX(' + (on ? '20px' : '0') + ')';
+    const setAdm = (id, k, v) => { const a = { ...(s.adm || {}) }; a[id] = { ...(a[id] || {}), [k]: v }; this.setState({ adm: a }); };
+    const nAgot = RAW.filter((p) => (ADM[p.id] || {}).agotado).length, nOcul = RAW.filter((p) => (ADM[p.id] || {}).oculto).length;
+    const pendientes = BANDEJA.filter((m, i) => !ATD[i]).length;
+    const panel = {
+      ...cf,
+      panelOpen: !!s.panelOpen, abrirPanel: () => this.setState({ panelOpen: true, menuOpen: false }), cerrarPanel: () => this.setState({ panelOpen: false }),
+      ptabs: [['pedidos', "Mensajes"], ['productos', 'Productos'], ['pagina', 'Página']].filter((t) => t[0] !== 'productos' || RAW.length).map(([k, l]) => ({ l: l + (k === 'pedidos' && pendientes ? ' · ' + pendientes : ''), on: String(TAB === k), pick: () => this.setState({ ptab: k }), style: chipT(TAB === k) })),
+      tabPedidos: TAB === 'pedidos', tabProductos: TAB === 'productos', tabPagina: TAB === 'pagina',
+      stats: [[String(pendientes), 'Por atender'], [String(BANDEJA.length - pendientes), 'Atendidos']].concat(RAW.length ? [[String(RAW.length - nOcul), 'Productos visibles'], [String(nAgot), 'Agotados']] : []).map(([n, l]) => ({ n, l })),
+      bandeja: BANDEJA.map((m, i) => ({ t: m.t, h: m.h + (m.ej ? ' · ejemplo' : ''), est: ATD[i] ? 'Atendido' : 'Nuevo', estStyle: 'padding: 4px 10px; border-radius: 999px; font-size: 13px; font-weight: 800; background: ' + (ATD[i] ? '#e6f4ea' : '#fff1d6') + '; color: ' + (ATD[i] ? '#17663a' : '#8a5300'), btn: ATD[i] ? 'Marcar como nuevo' : 'Marcar atendido', marcar: () => this.setState({ atendidos: { ...ATD, [i]: !ATD[i] } }) })),
+      prodsAdm: RAW.map((p) => { const o = ADM[p.id] || {}; const ag = !!o.agotado, vis = !o.oculto; return { nombre: p.nombre, img: p.img, bg: p.bg, precio: String(o.precio != null ? o.precio : p.precio), ver: fmt(o.precio != null ? o.precio : p.precio),
+        onPrecio: (e) => { const v = Number(e && e.target ? e.target.value : '') || 0; if (v > 0) setAdm(p.id, 'precio', v); },
+        ag: String(ag), vis: String(vis), swAg: sw(ag), swVis: sw(vis), kAg: knob(ag), kVis: knob(vis),
+        toggleAg: () => setAdm(p.id, 'agotado', !ag), toggleVis: () => setAdm(p.id, 'oculto', vis), fila: 'display: grid; grid-template-columns: 56px minmax(0, 1fr); gap: 10px 14px; align-items: center; padding: 14px 0; border-top: 1px solid #ececef; opacity: ' + (vis ? 1 : 0.55) }; }),
+      avisoNeg: CFG.aviso || '', hayAvisoNeg: !!(CFG.aviso || '').trim(),
+      onAvisoNeg: (e) => this.setState({ cfg: { ...CFG, aviso: e && e.target ? e.target.value : '' } }),
+      campos: ADMC.map((c) => ({ l: c.l, t: c.t, v: String(cf['cf_' + c.k]), on: (e) => this.setState({ cfg: { ...CFG, [c.k]: e && e.target ? e.target.value : '' } }) })),
+      hayCampos: ADMC.length > 0,
+    };
+    const base = {
+      ...panel,
+      ...this.cart(allC, "Pedido"),
+      isEsencia: s.plan === 'esencia', isWeb: s.plan !== 'esencia', isIntegral, simple, hasRedes: s.plan === 'impulso' || isIntegral,
+      planNote: NOTES[s.plan], count: String(s.count || 0),
+      plans: ['esencia', 'presencia', 'impulso', 'integral'].map((k) => ({ label: k.charAt(0).toUpperCase() + k.slice(1), on: String(s.plan === k), style: dark(s.plan === k), pick: () => this.setState({ plan: k }) })),
+      msgGeneral: '[DEMO] Hola Daniela, quiero más información.',
+      igCells: all.concat(all).slice(0, 9).map((p) => ({ bg: p.bg }))
+    };
+    const O = [{"t": "Café en Sotomayor", "d": "Barra nueva y luz cálida para que la gente se quede.", "foto": "barra de café", "bg": "#cdbba6", "img": "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20400%20400%22%20preserveAspectRatio%3D%22xMidYMid%20slice%22%3E%3Cdefs%3E%3ClinearGradient%20id%3D%22g%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%220%22%20y2%3D%221%22%3E%3Cstop%20offset%3D%220%22%20stop-color%3D%22%23d9ccbc%22%2F%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%23cdbba6%22%2F%3E%3C%2FlinearGradient%3E%3CradialGradient%20id%3D%22l%22%20cx%3D%22.3%22%20cy%3D%22.25%22%20r%3D%22.8%22%3E%3Cstop%20offset%3D%220%22%20stop-color%3D%22%23fff%22%20stop-opacity%3D%22.35%22%2F%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%23fff%22%20stop-opacity%3D%220%22%2F%3E%3C%2FradialGradient%3E%3C%2Fdefs%3E%3Crect%20width%3D%22400%22%20height%3D%22400%22%20fill%3D%22url%28%23g%29%22%2F%3E%3Crect%20y%3D%22270%22%20width%3D%22400%22%20height%3D%22130%22%20fill%3D%22%23b4a492%22%2F%3E%3Crect%20x%3D%22250%22%20y%3D%2260%22%20width%3D%22110%22%20height%3D%22150%22%20fill%3D%22%23fff%22%20opacity%3D%22.7%22%2F%3E%3Cpath%20d%3D%22M305%2060%20V210%20M250%20135%20H360%22%20stroke%3D%22%23b8a895%22%20stroke-width%3D%225%22%2F%3E%3Crect%20x%3D%2240%22%20y%3D%22200%22%20width%3D%22320%22%20height%3D%2290%22%20fill%3D%22%2385796b%22%2F%3E%3Crect%20x%3D%2230%22%20y%3D%22188%22%20width%3D%22340%22%20height%3D%2216%22%20fill%3D%22%23f4efe6%22%2F%3E%3Crect%20x%3D%2260%22%20y%3D%2280%22%20width%3D%22150%22%20height%3D%2270%22%20fill%3D%22%23998c7c%22%2F%3E%3Ccircle%20cx%3D%2280%22%20cy%3D%22250%22%20r%3D%225%22%20fill%3D%22%23d4b36a%22%2F%3E%3Ccircle%20cx%3D%22140%22%20cy%3D%22250%22%20r%3D%225%22%20fill%3D%22%23d4b36a%22%2F%3E%3Ccircle%20cx%3D%22200%22%20cy%3D%22250%22%20r%3D%225%22%20fill%3D%22%23d4b36a%22%2F%3E%3Ccircle%20cx%3D%22260%22%20cy%3D%22250%22%20r%3D%225%22%20fill%3D%22%23d4b36a%22%2F%3E%3Ccircle%20cx%3D%22320%22%20cy%3D%22250%22%20r%3D%225%22%20fill%3D%22%23d4b36a%22%2F%3E%3Cpath%20d%3D%22M120%200%20V60%20M180%200%20V60%22%20stroke%3D%22%232a2a2a%22%20stroke-width%3D%223%22%2F%3E%3Cpath%20d%3D%22M105%2060%20h30%20l-6%2016%20h-18%20z%20M165%2060%20h30%20l-6%2016%20h-18%20z%22%20fill%3D%22%23d4b36a%22%2F%3E%3Crect%20width%3D%22400%22%20height%3D%22400%22%20fill%3D%22url%28%23l%29%22%2F%3E%3C%2Fsvg%3E"}, {"t": "Casa campestre en Ruitoque", "d": "Terraza abierta al paisaje.", "foto": "terraza", "bg": "#d4c9b8", "img": "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20400%20400%22%20preserveAspectRatio%3D%22xMidYMid%20slice%22%3E%3Cdefs%3E%3ClinearGradient%20id%3D%22g%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%220%22%20y2%3D%221%22%3E%3Cstop%20offset%3D%220%22%20stop-color%3D%22%23ded6c9%22%2F%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%23d4c9b8%22%2F%3E%3C%2FlinearGradient%3E%3CradialGradient%20id%3D%22l%22%20cx%3D%22.3%22%20cy%3D%22.25%22%20r%3D%22.8%22%3E%3Cstop%20offset%3D%220%22%20stop-color%3D%22%23fff%22%20stop-opacity%3D%22.35%22%2F%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%23fff%22%20stop-opacity%3D%220%22%2F%3E%3C%2FradialGradient%3E%3C%2Fdefs%3E%3Crect%20width%3D%22400%22%20height%3D%22400%22%20fill%3D%22url%28%23g%29%22%2F%3E%3Crect%20y%3D%22270%22%20width%3D%22400%22%20height%3D%22130%22%20fill%3D%22%23bab0a1%22%2F%3E%3Crect%20x%3D%22250%22%20y%3D%2260%22%20width%3D%22110%22%20height%3D%22150%22%20fill%3D%22%23fff%22%20opacity%3D%22.7%22%2F%3E%3Cpath%20d%3D%22M305%2060%20V210%20M250%20135%20H360%22%20stroke%3D%22%23beb4a5%22%20stroke-width%3D%225%22%2F%3E%3Crect%20x%3D%2250%22%20y%3D%22200%22%20width%3D%22200%22%20height%3D%2280%22%20rx%3D%2214%22%20fill%3D%22%23948c80%22%2F%3E%3Crect%20x%3D%2240%22%20y%3D%22185%22%20width%3D%2240%22%20height%3D%2295%22%20rx%3D%2214%22%20fill%3D%22%23837c72%22%2F%3E%3Crect%20x%3D%22220%22%20y%3D%22185%22%20width%3D%2240%22%20height%3D%2295%22%20rx%3D%2214%22%20fill%3D%22%23837c72%22%2F%3E%3Crect%20x%3D%2270%22%20y%3D%22170%22%20width%3D%2260%22%20height%3D%2245%22%20rx%3D%2210%22%20fill%3D%22%23f4efe6%22%2F%3E%3Crect%20x%3D%22140%22%20y%3D%22175%22%20width%3D%2255%22%20height%3D%2240%22%20rx%3D%2210%22%20fill%3D%22%23d4b36a%22%2F%3E%3Cellipse%20cx%3D%22300%22%20cy%3D%22300%22%20rx%3D%2260%22%20ry%3D%2212%22%20fill%3D%22%23000%22%20opacity%3D%22.1%22%2F%3E%3Crect%20x%3D%22290%22%20y%3D%22225%22%20width%3D%2220%22%20height%3D%2275%22%20fill%3D%22%238a6a4f%22%2F%3E%3Ccircle%20cx%3D%22300%22%20cy%3D%22215%22%20r%3D%2234%22%20fill%3D%22%236f8a4f%22%2F%3E%3Crect%20width%3D%22400%22%20height%3D%22400%22%20fill%3D%22url%28%23l%29%22%2F%3E%3C%2Fsvg%3E"}, {"t": "Cocina abierta en Lagos", "d": "Se tumbó un muro y ganó la mesa familiar.", "foto": "cocina", "bg": "#dcd2c4", "img": "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20400%20400%22%20preserveAspectRatio%3D%22xMidYMid%20slice%22%3E%3Cdefs%3E%3ClinearGradient%20id%3D%22g%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%220%22%20y2%3D%221%22%3E%3Cstop%20offset%3D%220%22%20stop-color%3D%22%23e4ddd2%22%2F%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%23dcd2c4%22%2F%3E%3C%2FlinearGradient%3E%3CradialGradient%20id%3D%22l%22%20cx%3D%22.3%22%20cy%3D%22.25%22%20r%3D%22.8%22%3E%3Cstop%20offset%3D%220%22%20stop-color%3D%22%23fff%22%20stop-opacity%3D%22.35%22%2F%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%23fff%22%20stop-opacity%3D%220%22%2F%3E%3C%2FradialGradient%3E%3C%2Fdefs%3E%3Crect%20width%3D%22400%22%20height%3D%22400%22%20fill%3D%22url%28%23g%29%22%2F%3E%3Crect%20y%3D%22270%22%20width%3D%22400%22%20height%3D%22130%22%20fill%3D%22%23c1b8ac%22%2F%3E%3Crect%20x%3D%22250%22%20y%3D%2260%22%20width%3D%22110%22%20height%3D%22150%22%20fill%3D%22%23fff%22%20opacity%3D%22.7%22%2F%3E%3Cpath%20d%3D%22M305%2060%20V210%20M250%20135%20H360%22%20stroke%3D%22%23c6bdb0%22%20stroke-width%3D%225%22%2F%3E%3Crect%20x%3D%2240%22%20y%3D%22200%22%20width%3D%22320%22%20height%3D%2290%22%20fill%3D%22%238f887f%22%2F%3E%3Crect%20x%3D%2230%22%20y%3D%22188%22%20width%3D%22340%22%20height%3D%2216%22%20fill%3D%22%23f4efe6%22%2F%3E%3Crect%20x%3D%2260%22%20y%3D%2280%22%20width%3D%22150%22%20height%3D%2270%22%20fill%3D%22%23a59d93%22%2F%3E%3Ccircle%20cx%3D%2280%22%20cy%3D%22250%22%20r%3D%225%22%20fill%3D%22%23d4b36a%22%2F%3E%3Ccircle%20cx%3D%22140%22%20cy%3D%22250%22%20r%3D%225%22%20fill%3D%22%23d4b36a%22%2F%3E%3Ccircle%20cx%3D%22200%22%20cy%3D%22250%22%20r%3D%225%22%20fill%3D%22%23d4b36a%22%2F%3E%3Ccircle%20cx%3D%22260%22%20cy%3D%22250%22%20r%3D%225%22%20fill%3D%22%23d4b36a%22%2F%3E%3Ccircle%20cx%3D%22320%22%20cy%3D%22250%22%20r%3D%225%22%20fill%3D%22%23d4b36a%22%2F%3E%3Cpath%20d%3D%22M120%200%20V60%20M180%200%20V60%22%20stroke%3D%22%232a2a2a%22%20stroke-width%3D%223%22%2F%3E%3Cpath%20d%3D%22M105%2060%20h30%20l-6%2016%20h-18%20z%20M165%2060%20h30%20l-6%2016%20h-18%20z%22%20fill%3D%22%23d4b36a%22%2F%3E%3Crect%20width%3D%22400%22%20height%3D%22400%22%20fill%3D%22url%28%23l%29%22%2F%3E%3C%2Fsvg%3E"}, {"t": "Habitación principal en Floridablanca", "d": "Madera clara y guardado a medida.", "foto": "habitación", "bg": "#e0d4c3", "img": "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20400%20400%22%20preserveAspectRatio%3D%22xMidYMid%20slice%22%3E%3Cdefs%3E%3ClinearGradient%20id%3D%22g%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%220%22%20y2%3D%221%22%3E%3Cstop%20offset%3D%220%22%20stop-color%3D%22%23e7ded2%22%2F%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%23e0d4c3%22%2F%3E%3C%2FlinearGradient%3E%3CradialGradient%20id%3D%22l%22%20cx%3D%22.3%22%20cy%3D%22.25%22%20r%3D%22.8%22%3E%3Cstop%20offset%3D%220%22%20stop-color%3D%22%23fff%22%20stop-opacity%3D%22.35%22%2F%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%23fff%22%20stop-opacity%3D%220%22%2F%3E%3C%2FradialGradient%3E%3C%2Fdefs%3E%3Crect%20width%3D%22400%22%20height%3D%22400%22%20fill%3D%22url%28%23g%29%22%2F%3E%3Crect%20y%3D%22270%22%20width%3D%22400%22%20height%3D%22130%22%20fill%3D%22%23c5baab%22%2F%3E%3Crect%20x%3D%22250%22%20y%3D%2260%22%20width%3D%22110%22%20height%3D%22150%22%20fill%3D%22%23fff%22%20opacity%3D%22.7%22%2F%3E%3Cpath%20d%3D%22M305%2060%20V210%20M250%20135%20H360%22%20stroke%3D%22%23c9beaf%22%20stroke-width%3D%225%22%2F%3E%3Crect%20x%3D%2250%22%20y%3D%22200%22%20width%3D%22200%22%20height%3D%2280%22%20rx%3D%2214%22%20fill%3D%22%239c9488%22%2F%3E%3Crect%20x%3D%2240%22%20y%3D%22185%22%20width%3D%2240%22%20height%3D%2295%22%20rx%3D%2214%22%20fill%3D%22%238a8378%22%2F%3E%3Crect%20x%3D%22220%22%20y%3D%22185%22%20width%3D%2240%22%20height%3D%2295%22%20rx%3D%2214%22%20fill%3D%22%238a8378%22%2F%3E%3Crect%20x%3D%2270%22%20y%3D%22170%22%20width%3D%2260%22%20height%3D%2245%22%20rx%3D%2210%22%20fill%3D%22%23f4efe6%22%2F%3E%3Crect%20x%3D%22140%22%20y%3D%22175%22%20width%3D%2255%22%20height%3D%2240%22%20rx%3D%2210%22%20fill%3D%22%23d4b36a%22%2F%3E%3Cellipse%20cx%3D%22300%22%20cy%3D%22300%22%20rx%3D%2260%22%20ry%3D%2212%22%20fill%3D%22%23000%22%20opacity%3D%22.1%22%2F%3E%3Crect%20x%3D%22290%22%20y%3D%22225%22%20width%3D%2220%22%20height%3D%2275%22%20fill%3D%22%238a6a4f%22%2F%3E%3Ccircle%20cx%3D%22300%22%20cy%3D%22215%22%20r%3D%2234%22%20fill%3D%22%236f8a4f%22%2F%3E%3Crect%20width%3D%22400%22%20height%3D%22400%22%20fill%3D%22url%28%23l%29%22%2F%3E%3C%2Fsvg%3E"}];
+    const SV = [['asesoria', 'Asesoría', 'Una visita y recomendaciones por escrito', 25000], ['diseno', 'Diseño', 'Planos, materiales e imágenes 3D', 60000], ['obra', 'Diseño y obra', 'Te entrego el espacio terminado', 950000]];
+    const sv = SV.find((x) => x[0] === (s.sv || 'diseno'));
+    const m2 = Math.max(0, Number(s.m2) || 0);
+    const r1 = Math.round(m2 * sv[3] * 0.85 / 10000) * 10000, r2 = Math.round(m2 * sv[3] * 1.15 / 10000) * 10000;
+    return {
+      ...base,
+      menuOpen: !!s.menuOpen, menuItems: s.menuItems || [],
+      abrirMenu: () => { const items = (typeof document === 'undefined' ? [] : [...document.querySelectorAll('[data-menu]')]).filter((el) => el.getClientRects().length).map((el) => ({ l: el.getAttribute('data-menu'), id: el.id })); this.setState({ menuOpen: true, menuItems: [{ l: 'Inicio', id: '' }].concat(items) }); },
+      cerrarMenu: () => this.setState({ menuOpen: false }),
+      irA: (e) => { if (e && e.preventDefault) e.preventDefault(); const id = e && e.currentTarget ? e.currentTarget.getAttribute('data-ir') : ''; this.setState({ menuOpen: false }); setTimeout(() => { const el = id && document.getElementById(id); if (el) el.scrollIntoView({ behavior: 'smooth', block: 'start' }); else window.scrollTo({ top: 0, behavior: 'smooth' }); }, 40); },
+      aviso: s.aviso || '', hayAviso: !!s.aviso,
+      verRed: (e) => { if (e && e.preventDefault) e.preventDefault(); const a = e && e.currentTarget; const red = (a && a.getAttribute('data-red')) || 'perfil'; this.setState({ aviso: 'En la página real, este botón abre el ' + red + ' del negocio.' }); clearTimeout(this.__t); this.__t = setTimeout(() => this.setState({ aviso: '' }), 2600); },
+      preview: s.preview || '', hayPreview: !!s.preview, cerrarPreview: () => this.setState({ preview: '' }),
+      verMensaje: (e) => {
+        if (e && e.preventDefault) e.preventDefault();
+        const a = e && e.currentTarget;
+        let m = (a && a.getAttribute('data-msg')) || '[DEMO] Hola, quiero más información.';
+        if (a && a.hasAttribute('data-form') && a.parentElement) {
+          const extra = [...a.parentElement.querySelectorAll('label')].map((l) => { const f = l.querySelector('input, select'); const t = (l.childNodes[0] && l.childNodes[0].textContent || '').trim(); return f && f.value ? t + ': ' + f.value.replace('T', ' ') : ''; }).filter(Boolean);
+          if (extra.length) m += '\n' + extra.join('\n');
+        }
+        this.setState({ preview: m, cartOpen: false });
+      },
+      intro: !s.introDone, saltarIntro: () => this.setState({ introDone: true }),
+      onM2: (e) => this.setState({ m2: e && e.target ? e.target.value : '' }),
+      servicios: SV.map(([k, l, d]) => ({ l, d, on: String(sv[0] === k), pick: () => this.setState({ sv: k }), style: 'display: flex; flex-direction: column; align-items: flex-start; gap: 2px; min-height: 60px; padding: 10px 14px; border: 0; border-radius: 10px; text-align: left; font: inherit; cursor: pointer; background: ' + (sv[0] === k ? '#2b2723' : '#efe9e1') + '; color: ' + (sv[0] === k ? '#efe9e1' : '#2b2723') })),
+      m2txt: m2 ? m2 + ' m²' : 'tu espacio',
+      rango: m2 ? fmt(r1) + ' – ' + fmt(r2) : 'Escribe los m²',
+      calcMsg: '[DEMO] Hola Daniela, quiero cotizar ' + sv[1].toLowerCase() + (m2 ? ' para ' + m2 + ' m² (estimado ' + fmt(r1) + ' – ' + fmt(r2) + ')' : '') + '.',
+      otros: O, igCells: O.concat(O, O).slice(0, 9).map((o) => ({ bg: o.bg })),
+      deslizar: (e) => { const t = e && e.target; const box = t && t.closest('[data-ba]'); if (box) box.style.setProperty('--pos', t.value + '%'); },
+
+    };
+  }
+}
+
+mountDC('tpl', 'app', Component, {});
+</script>
+</body>
+</html>
